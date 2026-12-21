@@ -24,7 +24,7 @@
 
 **Why:** A blank value is more trustworthy than a plausible-looking invented value. Analytical categories also need a rationale and review source.
 
-**Tradeoff:** A 28-entity evidence cohort improves explainability but leaves most of the map without an economic archetype. The map reports this coverage directly. Unclassified entities remain neutral instead of inheriting a category from a broad country grouping.
+**Tradeoff:** A 35-entity evidence cohort improves explainability but leaves most of the map without an economic archetype. The map reports this coverage directly. Unclassified entities remain neutral instead of inheriting a category from a broad country grouping.
 
 ## Initial map interaction
 

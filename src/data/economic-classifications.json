@@ -528,5 +528,149 @@
         "finding": "Pharmaceuticals and shipping accounted for about 17% and 25% of exports in 2022; the OECD notes that spillovers to domestic employment and production are limited."
       }
     ]
+  },
+  {
+    "entityId": 1159321089,
+    "primaryArchetype": "resource-rentier",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Crude petroleum dominates merchandise exports and oil remains a significant source of government revenue. The public-revenue share is lower than in some oil-dependent states, so the assignment is based on both export concentration and fiscal reliance.",
+    "evidence": [
+      {
+        "source": "National Bureau of Statistics Nigeria, Foreign Trade in Goods Statistics Q3 2024",
+        "referenceYear": 2024,
+        "url": "https://nigerianstat.gov.ng/elibrary/read/1241595",
+        "finding": "Crude oil represented 65.44% of Nigeria’s total exports in Q3 2024."
+      },
+      {
+        "source": "IMF, How Nigeria Can Unleash its Economic Potential",
+        "referenceYear": 2024,
+        "url": "https://www.imf.org/en/News/Articles/2025/07/07/cf-how-nigeria-can-unleash-its-economic-potential",
+        "finding": "The IMF reports oil revenue at 30% of government revenue in 2024, showing a material fiscal role alongside export concentration."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320323,
+    "primaryArchetype": "resource-rentier",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Oil remains a dominant source of export earnings and public revenue, although its GDP contribution has declined and the government is pursuing diversification. The archetype signals continuing exposure to oil cycles.",
+    "evidence": [
+      {
+        "source": "IMF, Harnessing Angola’s Non-Oil Economic Growth: Economic Diversification in Angola",
+        "referenceYear": 2024,
+        "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2025/05/13/harnessing-angolas-non-oil-economic-growth-economic-diversification-in-angola-566924",
+        "finding": "The IMF estimates that oil activity accounted for 94% of exports and 60% of fiscal revenues, while its GDP share had fallen to about 25%."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320967,
+    "primaryArchetype": "resource-rentier",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Oil and gas remain unusually important to merchandise exports and public receipts, even as the economy has diversified into other activities. A large state footprint and ongoing reforms are additional context, not a separate archetype assignment here.",
+    "evidence": [
+      {
+        "source": "World Bank, Kazakhstan Program Document",
+        "referenceYear": 2025,
+        "url": "https://documents1.worldbank.org/curated/en/099022026183524631/pdf/BOSIB-280621a9-c5d4-4f5b-ac1b-0f7b25061440.pdf",
+        "finding": "The World Bank reports oil and gas at about 20% of GDP, 30% of government revenue and 55% of merchandise exports."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320415,
+    "primaryArchetype": "tourism-island",
+    "secondaryArchetypes": [
+      "financial-trade-hub"
+    ],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Tourism is a major employer and driver of external activity, while international financial services are also large. The assignment balances both structures and uses modelled tourism GDP estimates cautiously.",
+    "evidence": [
+      {
+        "source": "World Bank, The Bahamas Data360 Economy Snapshot: Tourism",
+        "referenceYear": 2023,
+        "url": "https://documents1.worldbank.org/curated/en/099158411192433495/pdf/IDU-4c40328e-643f-40b3-9ca6-629e387380a0.pdf",
+        "finding": "Tourism is reported to contribute 43.8% of employment in 2023; the estimate is a model-based tourism-sector measure."
+      },
+      {
+        "source": "Bahamas Ministry of Finance, Fiscal Strategy Report 2025, Table 8",
+        "referenceYear": 2024,
+        "url": "https://cdn.bahamas.gov.bs/tenant/tenanttgotb/documents/mof-fiscalstrategy-85x11in-1-23-final-dig-20251016134311.pdf",
+        "finding": "The Ministry’s CGE model estimates tourism at 12.2% of GDP in FY2023/24 and 12.6% in FY2024/25; financial services are larger at about 30%."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320449,
+    "primaryArchetype": "tourism-island",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Tourism contributes substantially to output and employment in this island economy. Estimates vary by whether they include indirect effects, so this record uses the World Bank’s direct and total tourism measures without combining them.",
+    "evidence": [
+      {
+        "source": "World Bank, Barbados Data360 Economy Snapshot: Tourism",
+        "referenceYear": 2024,
+        "url": "https://documents1.worldbank.org/curated/en/099256410152577171/pdf/IDU-7908e885-acb5-467f-869f-d2afe104e749.pdf",
+        "finding": "The snapshot estimates tourism at 24.0% of GDP and 34.5% of employment in 2024."
+      },
+      {
+        "source": "Government of Barbados, Second Nationally Determined Contribution",
+        "referenceYear": 2024,
+        "url": "https://unfccc.int/sites/default/files/2025-09/Barbados%2520Second%2520NDC.pdf",
+        "finding": "The government reports tourism’s direct GDP contribution at 17.5% and cites a higher 31% estimate when indirect effects are included."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320331,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Agricultural and food exports form a large share of merchandise exports, especially soy, maize, meat and wheat. The country also has substantial industrial and service activity, so the label describes export composition rather than the full productive structure.",
+    "evidence": [
+      {
+        "source": "Argentina Ministry of Foreign Affairs, Panorama of Argentine Agrifood and Beverage Exports 2024",
+        "referenceYear": 2024,
+        "url": "https://cancilleria.gob.ar/userfiles/ut/2026-02_panorama_agroalimentos_y_bebdas_arg_iii_web.pdf",
+        "finding": "Agrifood and beverage exports totalled US$45.6 billion in 2024; soybean, maize, meat and wheat complexes were the leading groups."
+      },
+      {
+        "source": "INDEC, Argentine Foreign Trade: December 2024 Estimates",
+        "referenceYear": 2024,
+        "url": "https://www.indec.gob.ar/uploads/informesdeprensa/ica_01_25A3C543FBCD.pdf",
+        "finding": "Total Argentine exports were US$79.7 billion in 2024, placing the agrifood export total at roughly 57% of merchandise export value."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320877,
+    "primaryArchetype": "advanced-services",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Computer and business services dominate reported service exports, supporting an advanced-services fit. Gross cross-border values are strongly affected by multinational intellectual property and accounting structures, so they should not be interpreted as equivalent domestic value added.",
+    "evidence": [
+      {
+        "source": "Central Statistics Office Ireland, International Trade in Services 2024",
+        "referenceYear": 2024,
+        "url": "https://www.cso.ie/en/releasesandpublications/ep/p-its/internationaltradeinservices2024/",
+        "finding": "Computer services exports reached €278.7 billion, 58% of total service exports; the CSO also reports large royalty and R&D service imports, highlighting multinational-related flows."
+      },
+      {
+        "source": "Central Statistics Office Ireland, Supply and Use and Input-Output Tables 2023",
+        "referenceYear": 2023,
+        "url": "https://www-cloud.cso.ie/en/releasesandpublications/ep/p-sauio/supplyanduseandinput-outputtablesforireland2023/",
+        "finding": "Domestic production and exports are heavily concentrated in multinational-dominated pharmaceutical, computer/electronics manufacturing and information/communication sectors."
+      }
+    ]
   }
 ]

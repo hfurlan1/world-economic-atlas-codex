@@ -58,6 +58,14 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Data validation confirmed all 28 IDs are unique, exist in the geography index and have source evidence. Production build and lint passed; browser review confirmed `28/279 · PROVISIONAL` and the Indonesia caveat rendered without console errors.
 - Limitation: 251 boundaries still have no economic archetype assignment. Records remain analytical and provisional.
 
+## Milestone 7 — Add commodity, tourism and service cases
+
+- Added provisional assignments for Nigeria, Angola, Kazakhstan, The Bahamas, Barbados, Argentina and Ireland. Coverage now stands at 35 of 279 entities with 53 evidence findings.
+- Added several resource-export cases across Africa and Central Asia, two Caribbean tourism economies, Argentina’s agro-food export concentration and Ireland’s service-export structure.
+- Recorded the Bahamas’ financial-service overlap and Ireland’s multinational accounting caveat. Nigeria’s oil revenue share was not treated as the only signal; export concentration is also documented.
+- Data validation confirmed unique Natural Earth IDs, geography matches and evidence for each record. Production build and lint passed; browser review confirmed `35/279 · PROVISIONAL` and The Bahamas profile’s secondary financial-hub label and source links, with no console errors.
+- Limitation: 244 boundaries still have no archetype assignment. The evidence cohort is not globally representative.
+
 ## Next milestone
 
-Continue to broaden geographic archetype coverage, then implement the separately filterable economic-system dimension using a clearly sourced and reviewed classification.
+Complete another focused archetype review for remaining underrepresented categories and territories, then implement the separately filterable economic-system dimension using clearly sourced and reviewed classifications.
