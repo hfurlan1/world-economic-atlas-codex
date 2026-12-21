@@ -1,0 +1,104 @@
+[
+  {
+    "entityId": 1159320441,
+    "structures": ["agricultural", "industrial", "service-based", "diversified"],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Brazil has substantial output across agriculture, industry and services. Services are the largest component, while agriculture and industry remain material parts of production; this record preserves the multi-sector structure rather than selecting one dominant label.",
+    "evidence": [
+      { "structure": "agricultural", "source": "IBGE, GDP grows 2.3% in 2025", "referenceYear": 2025, "url": "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en/45977-gdp-grows-2-3-in-2025-and-closes-the-year-at-r-12-7-trillion", "finding": "Agriculture generated R$775.3 billion in value added in 2025." },
+      { "structure": "industrial", "source": "IBGE, GDP grows 2.3% in 2025", "referenceYear": 2025, "url": "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en/45977-gdp-grows-2-3-in-2025-and-closes-the-year-at-r-12-7-trillion", "finding": "Industry generated R$2.6 trillion in value added in 2025." },
+      { "structure": "service-based", "source": "IBGE, GDP grows 2.3% in 2025", "referenceYear": 2025, "url": "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en/45977-gdp-grows-2-3-in-2025-and-closes-the-year-at-r-12-7-trillion", "finding": "Services generated R$7.6 trillion in value added in 2025, the largest of the three broad sectors." },
+      { "structure": "diversified", "source": "IBGE, GDP grows 2.3% in 2025", "referenceYear": 2025, "url": "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en/45977-gdp-grows-2-3-in-2025-and-closes-the-year-at-r-12-7-trillion", "finding": "All three broad sectors had measurable value added: agriculture R$775.3 billion, industry R$2.6 trillion and services R$7.6 trillion." }
+    ]
+  },
+  {
+    "entityId": 1159320539,
+    "structures": ["industrial", "service-based", "diversified"],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Germany combines a substantial industrial sector with a larger services sector. Agriculture is small; the designation reflects the coexistence of major industry and service production, not equal shares.",
+    "evidence": [
+      { "structure": "industrial", "source": "Destatis, Statistical Country Profile Germany", "referenceYear": 2024, "url": "https://www.destatis.de/EN/Themes/Countries-Regions/International-Statistics/Country-Profiles/germany.pdf", "finding": "Industry represented 28.5% of Germany's gross value added in 2024." },
+      { "structure": "service-based", "source": "Destatis, Statistical Country Profile Germany", "referenceYear": 2024, "url": "https://www.destatis.de/EN/Themes/Countries-Regions/International-Statistics/Country-Profiles/germany.pdf", "finding": "Services represented 70.6% of Germany's gross value added in 2024." },
+      { "structure": "diversified", "source": "Destatis, Statistical Country Profile Germany", "referenceYear": 2024, "url": "https://www.destatis.de/EN/Themes/Countries-Regions/International-Statistics/Country-Profiles/germany.pdf", "finding": "Germany had measurable agriculture (0.9%), industry (28.5%) and services (70.6%) value-added shares in 2024." }
+    ]
+  },
+  {
+    "entityId": 1159320471,
+    "structures": ["industrial", "technology", "service-based", "diversified"],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "China's output spans agriculture, manufacturing and services, with substantial high-technology manufacturing and digital activity. The technology label refers to documented production and value added, not to every part of the economy.",
+    "evidence": [
+      { "structure": "industrial", "source": "China National Bureau of Statistics, 2025 National Economic and Social Development Statistical Communiqué", "referenceYear": 2025, "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html", "finding": "Manufacturing value added grew 6.4% in 2025; equipment and high-tech manufacturing represented 36.8% and 17.1% of above-scale industrial value added." },
+      { "structure": "technology", "source": "China National Bureau of Statistics, 2025 National Economic and Social Development Statistical Communiqué", "referenceYear": 2025, "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html", "finding": "High-tech manufacturing represented 17.1% of above-scale industrial value added in 2025 and grew 9.4%." },
+      { "structure": "service-based", "source": "China National Bureau of Statistics, 2025 National Economic and Social Development Statistical Communiqué", "referenceYear": 2025, "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html", "finding": "The tertiary sector generated 57.7% of GDP in 2025, while information and software services grew faster than GDP." },
+      { "structure": "diversified", "source": "China National Bureau of Statistics, 2025 National Economic and Social Development Statistical Communiqué", "referenceYear": 2025, "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html", "finding": "The official GDP account records material primary, secondary and tertiary sectors; manufacturing and services were both large parts of output in 2025." }
+    ]
+  },
+  {
+    "entityId": 1159321031,
+    "structures": ["financial", "service-based"],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Financial services are an unusually large part of Luxembourg's measured value added and sit within a broad services-heavy economy. The percentages describe domestic value added rather than assets administered for clients.",
+    "evidence": [
+      { "structure": "financial", "source": "STATEC, Luxembourg in Figures 2025", "referenceYear": 2024, "url": "https://statistiques.public.lu/dam-assets/catalogue-publications/luxembourg-en-chiffres/2025/luxembourg-in-figures-2025.pdf", "finding": "Financial services accounted for 25.5% of value added at basic prices in 2024." },
+      { "structure": "service-based", "source": "STATEC, Luxembourg in Figures 2025", "referenceYear": 2024, "url": "https://statistiques.public.lu/dam-assets/catalogue-publications/luxembourg-en-chiffres/2025/luxembourg-in-figures-2025.pdf", "finding": "Trade, hospitality, transport and communications; financial services; business services; public services; and education, health and social protection together made up most value added in 2024." }
+    ]
+  },
+  {
+    "entityId": 1159320917,
+    "structures": ["tourism", "service-based"],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Tourism is a distinct, measurable part of Iceland's service economy, with significant GDP, employment and service-export contributions. The broader service-based label reflects the national accounts; the tourism label captures the visitor-facing activity within it.",
+    "evidence": [
+      { "structure": "tourism", "source": "OECD, Tourism Trends and Policies 2026: Iceland", "referenceYear": 2024, "url": "https://www.oecd.org/en/publications/oecd-tourism-trends-and-policies-2026_3fd3cd75-en/full-report/iceland_a50f14f0.html", "finding": "Tourism directly contributed 8.7% of GDP, 15.8% of employment and 45.6% of service exports in 2024." },
+      { "structure": "service-based", "source": "OECD, Tourism Trends and Policies 2026: Iceland", "referenceYear": 2024, "url": "https://www.oecd.org/en/publications/oecd-tourism-trends-and-policies-2026_3fd3cd75-en/full-report/iceland_a50f14f0.html", "finding": "Services dominate national value added and tourism alone generated 45.6% of total service exports in 2024." }
+    ]
+  },
+  {
+    "entityId": 1159321173,
+    "structures": ["agricultural", "extractive"],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Papua New Guinea's export production includes large mineral and gas flows alongside agricultural commodities. The evidence measures exports relative to GDP and should not be read as direct sector GDP shares.",
+    "evidence": [
+      { "structure": "agricultural", "source": "Bank of Papua New Guinea, International Commodity Price Index methodological note", "referenceYear": 2025, "url": "https://www.bankpng.gov.pg/sites/default/files/2026-10/Methodological%20Note%20on%20the%20Computation%20of%20the%20BPNG-ICPI.pdf", "finding": "The Bank describes agricultural exports as a backbone of the commodity export base and identifies coffee, cocoa and palm oil among important non-mineral exports." },
+      { "structure": "extractive", "source": "Bank of Papua New Guinea, International Commodity Price Index methodological note", "referenceYear": 2025, "url": "https://www.bankpng.gov.pg/sites/default/files/2026-10/Methodological%20Note%20on%20the%20Computation%20of%20the%20BPNG-ICPI.pdf", "finding": "The Bank reports mineral-sector commodity exports equivalent to about 36% of GDP on average, with gas, gold and copper central to the export base." }
+    ]
+  },
+  {
+    "entityId": 1159321135,
+    "structures": ["agricultural", "tourism"],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Agricultural products and international tourism are both important export activities in New Zealand. Tourism is measured separately from its indirect supply-chain effects; the sources show a multi-sector export profile rather than a single dominant productive sector.",
+    "evidence": [
+      { "structure": "agricultural", "source": "Stats NZ, Tourism Satellite Account: Year ended March 2024", "referenceYear": 2024, "url": "https://www.stats.govt.nz/information-releases/tourism-satellite-account-year-ended-march-2024/", "finding": "Dairy products, including casein, generated NZ$21.1 billion in export value in the year ended March 2024, exceeding the NZ$16.9 billion recorded for international tourism exports." },
+      { "structure": "tourism", "source": "Stats NZ, Tourism Satellite Account: Year ended March 2024", "referenceYear": 2024, "url": "https://www.stats.govt.nz/information-releases/tourism-satellite-account-year-ended-march-2024/", "finding": "International tourism contributed NZ$16.9 billion, or 17.2% of exports, and directly contributed 4.4% of GDP in the year ended March 2024." }
+    ]
+  },
+  {
+    "entityId": 1159320407,
+    "structures": ["industrial"],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Manufactured goods dominate Bangladesh's goods export mix, led by ready-made garments. This supports an industrial export-structure label but is not a claim that manufacturing has the same share of GDP or employment.",
+    "evidence": [
+      { "structure": "industrial", "source": "Bangladesh Bank, Balance of Payments Annual Report 2024–25", "referenceYear": 2025, "url": "https://www.bb.org.bd/pub/annual/bop/bop%2024-25.pdf", "finding": "Manufactured products made up 97.0% of goods exports in FY2024–25; knitwear and woven garments represented 43.8% and 37.7% respectively." }
+    ]
+  },
+  {
+    "entityId": 1159321197,
+    "structures": ["extractive"],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Hydrocarbon extraction is a major source of exports and public revenue. The label describes the extractive component of productive structure; Qatar's substantial non-hydrocarbon output is not excluded.",
+    "evidence": [
+      { "structure": "extractive", "source": "U.S. Energy Information Administration, Qatar Country Analysis", "referenceYear": 2023, "url": "https://www.eia.gov/international/content/analysis/countries_long/qatar/", "finding": "Hydrocarbon earnings accounted for 83% of government revenue in 2023 and natural gas is central to Qatar's export production." }
+    ]
+  }
+]

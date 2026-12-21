@@ -39,3 +39,9 @@ The initial political map filter uses the four source labels from the 2025 Regim
 ## Economic system categories
 
 Economic systems are a separate dimension from economic archetypes and political regimes. The first six provisional profiles are in `src/data/economic-systems.json`; the map layer and its filters use eight product categories: liberal market capitalism, mixed market economy, state capitalism, social market economy, state socialism, market socialism, rentier state economy and other documented hybrid arrangements. Unassigned entities stay neutral. These labels summarize the economic order and ownership/coordination rules using constitutional, government and institutional evidence; the source wording is retained where a product label is an analytical fit rather than the entity's official term.
+
+## Productive structure categories
+
+Productive structure is an independent, multi-label dimension recorded in `src/data/productive-structures.json`. Current categories are agricultural, industrial, extractive, financial, tourism, technology, service-based and diversified. A country may carry several labels when the evidence supports multiple significant activities. “Diversified” is used only when sources show material activity across multiple broad sectors; it does not mean that sector shares are equal.
+
+The map highlights one chosen structure at a time so that overlapping labels do not need an invented priority order. Other archetype, regime and economic-system filters can remain active and narrow the highlighted entities. Evidence can refer to GDP/value added, exports, employment or public revenue; each record states what its source actually measures. These signals are not interchangeable, so all nine current records remain provisional. Unreviewed entities stay neutral.

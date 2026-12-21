@@ -91,6 +91,9 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Added system status, rationale and source links to country profiles. Current coverage is 6 of 279 entities with 8 source findings; unsupported systems remain neutral.
 - Production build and lint passed. Manual browser review verified layer switching, combined filters and Qatar's sourced system profile.
 
-## Next milestone
+## Milestone 12 — Add an independent productive-structure layer
 
-Add an evidence-backed productive-structure dimension with independent multi-select filters and map view, while keeping all three classification dimensions separate.
+- Added nine provisional multi-label country profiles across eight productive-structure categories, supported by 21 source findings from national statistical agencies and other public institutions.
+- Added an independent map layer and category highlight. A chosen structure combines with archetype, regime and economic-system filters; profiles show all supported structure tags and their source links.
+- Kept entities without reviewed evidence neutral and explained that GDP/value added, export, employment and fiscal measures are distinct signals.
+- Next: expand evidence coverage and begin adding sourced indicator observations without filling gaps by assumption.

@@ -12,6 +12,10 @@ The index includes `kind`, source-reported names/type, ISO/M49 identifiers and `
 
 `src/data/economic-classifications.json` is keyed by Natural Earth `entityId`. Each record stores one `primaryArchetype`, zero to two `secondaryArchetypes`, `status`, `reviewedOn`, a concise rationale and source evidence. Each evidence item has a source name, URL, reference year (or `null` when the source does not specify one) and a short factual finding. The status remains provisional because archetypes are the atlas's synthesis rather than an official source category. The map colors by the primary category; filters match both primary and secondary categories.
 
+## Productive structure record
+
+`src/data/productive-structures.json` is also keyed by Natural Earth `entityId`. Each provisional record has a `structures` array, rationale, review date and evidence items. Every evidence item identifies the structure it supports and records source, reference year, URL and a short finding. Multiple labels are allowed; the map highlights a selected label and the country panel displays all assigned labels. These records are separate from archetypes, political regimes and economic systems.
+
 ## Country profile
 
 - `id`: stable project identifier (planned profile key; map entities currently use Natural Earth `NE_ID`).

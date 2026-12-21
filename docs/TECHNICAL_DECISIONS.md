@@ -34,6 +34,14 @@
 
 **Tradeoff:** The six initial system profiles provide partial coverage. Unclassified entities use the neutral map color; the UI shows coverage and keeps filter selections combinable across dimensions.
 
+## Multi-label productive structure layer
+
+**Decision:** Store productive structures as a separate dataset that can assign several sector labels to one entity. Selecting a category highlights matching entities while keeping filters from the other dimensions combinable.
+
+**Why:** Countries commonly have meaningful production in several sectors. A single “primary structure” would imply a ranking the evidence does not always establish, especially when source measures range across value added, exports, employment and public revenue.
+
+**Tradeoff:** The map highlights one productive category at a time for legibility, while country profiles show all assigned categories. Nine provisional profiles provide a first evidence cohort, not full coverage.
+
 ## Initial map interaction
 
 The map uses an in-app MapLibre style with a dark background and local GeoJSON features converted from TopoJSON. No paid basemap or API key is required for this initial view. Selected entities open a side panel while the map remains visible.
