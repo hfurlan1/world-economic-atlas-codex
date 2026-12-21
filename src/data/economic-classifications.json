@@ -672,5 +672,97 @@
         "finding": "Domestic production and exports are heavily concentrated in multinational-dominated pharmaceutical, computer/electronics manufacturing and information/communication sectors."
       }
     ]
+  },
+  {
+    "entityId": 1159321363,
+    "primaryArchetype": "advanced-industrial",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Manufacturing is the leading economic sector and exports are overwhelmingly manufactured goods, with pharmaceuticals and medical devices central to the export profile. The territory's distinct industrial structure is documented directly by its planning agencies.",
+    "evidence": [
+      {
+        "source": "Puerto Rico Planning Board, Economic Report to the Governor and Legislative Assembly 2024",
+        "referenceYear": 2024,
+        "url": "https://docs.pr.gov/files/JP-Junta%20de%20Planificacion/Programa%20de%20Planificaci%C3%B3n%20Econ%C3%B3mica%20y%20Social/Informe%20Economico%20Gobernadora/PRs-Economy-2024.pdf",
+        "finding": "Manufacturing represented 44.2% of Puerto Rico GDP; manufactured products were 96.5% of registered merchandise exports in fiscal year 2024."
+      },
+      {
+        "source": "Puerto Rico Department of Economic Development and Commerce, Pharmaceutical and Medicine Manufacturing Profile 2025",
+        "referenceYear": 2024,
+        "url": "https://docs.pr.gov/files/DDEC/DEDC%20PUERTO%20RICO%20DATA%20CENTER/Puerto%20Rico%20Industry%20Profiles/Puerto%20Rico%27s%20Pharmaceutical%20Profile%202025.pdf",
+        "finding": "Pharmaceutical exports reached $48.3 billion in fiscal year 2024, 74% of Puerto Rico's total exports."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320705,
+    "primaryArchetype": "financial-trade-hub",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "International business is Bermuda's largest individual industry, while financial and insurance activities provide another substantial share of local GDP. The classification describes Bermuda's own economic structure.",
+    "evidence": [
+      {
+        "source": "Government of Bermuda, Bermuda's Economic and Employment Drivers",
+        "referenceYear": 2025,
+        "url": "https://www.gov.bm/news/bermudas-economic-and-employment-drivers",
+        "finding": "International business contributed about 29% of Bermuda GDP in 2025 and financial and insurance activities contributed 14.9%."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320707,
+    "primaryArchetype": "financial-trade-hub",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Financial services are the largest specialized sector and account for over 30% of Cayman Islands GDP, supporting the financial-hub archetype. Tourism and other services also matter, so the label is an analytical summary rather than a claim that finance dominates every dimension.",
+    "evidence": [
+      {
+        "source": "Cayman Islands Government, Cayman Islands Economy Grew 3.1 Percent in 2024",
+        "referenceYear": 2024,
+        "url": "https://gov.ky/w/cayman-islands-economy-grew-3.1-percent-in-2024",
+        "finding": "Financial services accounted for over 30% of GDP; services overall accounted for 89.1% of GDP in 2024."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320475,
+    "primaryArchetype": "tourism-island",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Visitor spending and arrivals are exceptionally large and directly tracked components of Macao's economy. This label captures the outsized visitor economy; Macao is a special administrative region connected to mainland China, not an island state.",
+    "evidence": [
+      {
+        "source": "Macao Statistics and Census Service, Visitor Expenditure Survey 2024",
+        "referenceYear": 2024,
+        "url": "https://www.gcs.gov.mo/news/detail/en/N25BGmjh5m?category=Economy_and_Finance",
+        "finding": "Visitors spent MOP 75.36 billion in 2024, excluding gaming expenses, while arrivals rose 23.8% year on year to 34.93 million."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320551,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Greenland's export base is exceptionally concentrated in fish and shellfish, leaving the economy exposed to fisheries and world prices. This assignment uses the export profile documented by Greenland Statistics.",
+    "evidence": [
+      {
+        "source": "Statistics Greenland, Greenland in Figures 2026",
+        "referenceYear": 2025,
+        "url": "https://www.stat.gl/en/gif/Greenland%20in%20Figures%202026.pdf",
+        "finding": "The fishing industry provides over 90% of Greenland's exports; fish and shellfish dominate the export mix."
+      },
+      {
+        "source": "Statistics Greenland, Trade in goods",
+        "referenceYear": 2025,
+        "url": "https://stat.gl/en/statistics/aningaasat/IE/foreign_trade.html",
+        "finding": "Fish, crustaceans and molluscs make up over 90% of export value, making the export structure sensitive to fish prices and fisheries quotas."
+      }
+    ]
   }
 ]

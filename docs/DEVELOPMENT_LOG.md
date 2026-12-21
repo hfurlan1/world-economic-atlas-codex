@@ -60,12 +60,18 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 
 ## Milestone 7 — Add commodity, tourism and service cases
 
-- Added provisional assignments for Nigeria, Angola, Kazakhstan, The Bahamas, Barbados, Argentina and Ireland. Coverage now stands at 35 of 279 entities with 53 evidence findings.
+- Added provisional assignments for Nigeria, Angola, Kazakhstan, The Bahamas, Barbados, Argentina and Ireland. Coverage then stood at 35 of 279 entities with 53 evidence findings.
 - Added several resource-export cases across Africa and Central Asia, two Caribbean tourism economies, Argentina’s agro-food export concentration and Ireland’s service-export structure.
 - Recorded the Bahamas’ financial-service overlap and Ireland’s multinational accounting caveat. Nigeria’s oil revenue share was not treated as the only signal; export concentration is also documented.
 - Data validation confirmed unique Natural Earth IDs, geography matches and evidence for each record. Production build and lint passed; browser review confirmed `35/279 · PROVISIONAL` and The Bahamas profile’s secondary financial-hub label and source links, with no console errors.
 - Limitation: 244 boundaries still have no archetype assignment. The evidence cohort is not globally representative.
 
+## Milestone 8 — Add evidence-backed territory profiles
+
+- Added Puerto Rico, Bermuda, Cayman Islands, Macao and Greenland using sources that describe each entity directly, without copying its sovereign country’s assignment.
+- Covered advanced manufacturing, international finance, visitor-economy scale and fisheries export concentration. Macao’s tourism label is specifically about its visitor economy; it is not described as an island state.
+- Coverage now stands at 40 of 279 entities with 60 source findings. All five records remain provisional and include source years and caveats.
+
 ## Next milestone
 
-Complete another focused archetype review for remaining underrepresented categories and territories, then implement the separately filterable economic-system dimension using clearly sourced and reviewed classifications.
+Continue reviewing underrepresented regions and archetypes, then implement the separately filterable economic-system dimension with clearly sourced and reviewed classifications.
