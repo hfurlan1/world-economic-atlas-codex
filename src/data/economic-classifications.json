@@ -235,7 +235,7 @@
         "source": "IMF, Kuwait: 2024 Article IV Consultation",
         "referenceYear": 2024,
         "url": "https://www.elibrary.imf.org/downloadpdf/view/journals/002/2024/328/002.2024.issue-328-en.pdf",
-      "finding": "The IMF government-finance table reports oil as Kuwait’s largest single budget revenue item in FY2023/24 and FY2024/25, while investment income is separately material."
+        "finding": "The IMF government-finance table reports oil as Kuwait’s largest single budget revenue item in FY2023/24 and FY2024/25, while investment income is separately material."
       }
     ]
   },
@@ -416,6 +416,116 @@
         "referenceYear": 2023,
         "url": "https://www.cbs.nl/en-gb/news/2024/48/services-sector-accounts-for-over-three-quarters-of-dutch-economy",
         "finding": "Services accounted for 77% of economic output in 2023 and four-fifths of hours worked."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320625,
+    "primaryArchetype": "tourism-island",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Tourism provides a material, directly measured contribution to value added in this island economy. The share fell in 2025, so this fit describes continued structural importance rather than uninterrupted growth.",
+    "evidence": [
+      {
+        "source": "Fiji Bureau of Statistics, Fiji’s Direct Tourism Contribution 2025",
+        "referenceYear": 2025,
+        "url": "https://www.statsfiji.gov.fj/fijis-direct-tourism-contribution-2024-2/",
+        "finding": "The provisional Tourism Satellite Account reports direct tourism gross value added at 12.2% of total GVA in 2025, down from 13.1% in 2024. The measure excludes indirect and induced effects."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321079,
+    "primaryArchetype": "tourism-island",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Tourism contributes materially to both output and employment and is a major source of foreign exchange. Mauritius is also diversified across manufacturing, ICT and finance, so tourism is a leading structural feature rather than the only important sector.",
+    "evidence": [
+      {
+        "source": "World Bank, Mauritius Country Climate and Development Report: High-Value Tourism",
+        "referenceYear": 2024,
+        "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099020926131038402",
+        "finding": "The report estimates tourism at around 20% of GDP and 14% of employment; gross tourism earnings were MUR 93.6 billion in 2024."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320845,
+    "primaryArchetype": "emerging-industrializing",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Manufacturing remains a large source of employment and value added, but the share of manufacturing in GDP has declined and medium- to high-skill industries have struggled to grow. This is a cautious fit based on an ongoing industrial-transition agenda, not a claim of recent broad-based acceleration.",
+    "evidence": [
+      {
+        "source": "World Bank, Indonesia Growth and Jobs Report: Structural Transformation, Productivity, and Good Jobs",
+        "referenceYear": 2024,
+        "url": "https://www.worldbank.org/en/country/indonesia/publication/indonesia-growth-and-jobs-report-running-faster-for-longer-structural-transformation-productivity-and-good-jobs",
+        "finding": "The World Bank says manufacturing employs about 22% of the workforce and remains a critical pillar, but medium- to high-skill industries have struggled to expand."
+      },
+      {
+        "source": "World Bank, Indonesia Growth and Jobs Report, Chapter 2",
+        "referenceYear": 2024,
+        "url": "https://documents1.worldbank.org/curated/en/099012326005030218/pdf/P180900-719ea266-fcef-4269-8fcb-4fb184482031.pdf",
+        "finding": "Manufacturing value added remains around 20% of GDP, but its share has begun to decline; the report emphasizes that higher-value manufacturing and enabling services need to accelerate."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321195,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Exports are concentrated in agricultural and energy products, including soy, beef and electricity. The mix includes processed agroindustry as well as primary goods, so the archetype signals export concentration and sectoral orientation rather than an unprocessed commodity-only economy.",
+    "evidence": [
+      {
+        "source": "Paraguay Ministry of Economy and Finance, Economic and Commercial Profile: Paraguay 2025",
+        "referenceYear": 2024,
+        "url": "https://www.mef.gov.py/sites/default/files/2025-07/PEC_PARAGUAY_2025.pdf",
+        "finding": "The five largest exports represented 61.1% of total exports. Soybeans were 29.0%, electricity 10.9%, and fresh and frozen beef together 15.7%."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321431,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Mineral products and precious metals form a substantial part of the export basket, although South Africa also has a large and diverse manufacturing and services economy. This assignment captures a major external-trade structure and should not be read as a complete description of domestic production.",
+    "evidence": [
+      {
+        "source": "U.S. Geological Survey, The Mineral Industry of South Africa 2024",
+        "referenceYear": 2024,
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-south-africa.pdf",
+        "finding": "Crude mineral products, including refined metals and fuel minerals, accounted for nearly 29% of South Africa’s total exports in 2024."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320547,
+    "primaryArchetype": "advanced-services",
+    "secondaryArchetypes": [
+      "advanced-industrial"
+    ],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Services make up most value added, while knowledge-intensive shipping and pharmaceutical activity are internationally significant. Denmark also exports substantial chemicals and machinery, so advanced industry is recorded as a secondary fit; multinational production abroad complicates how export values map to domestic activity.",
+    "evidence": [
+      {
+        "source": "OECD Economic Surveys: Denmark 2026, Basic Statistics of Denmark 2024",
+        "referenceYear": 2024,
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-denmark-2026_3d6cb4b8-en/full-report/basic-statistics-of-denmark-2024_9949bd88.html",
+        "finding": "Services represented 72.1% of value added; chemicals and machinery/electronics represented 24.5% and 20.1% of merchandise exports, respectively."
+      },
+      {
+        "source": "OECD Economic Surveys: Denmark 2024",
+        "referenceYear": 2022,
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-denmark-2024_d5c6f307-en/full-report/component-4.html",
+        "finding": "Pharmaceuticals and shipping accounted for about 17% and 25% of exports in 2022; the OECD notes that spillovers to domestic employment and production are limited."
       }
     ]
   }

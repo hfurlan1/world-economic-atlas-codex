@@ -50,6 +50,14 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Validated that all 22 Natural Earth IDs are unique, exist in the geography index and have at least one evidence record. Production build and lint passed; the browser showed `22/279 · PROVISIONAL`, and Qatar's source-backed profile rendered without console errors.
 - Limitation: 257 boundaries still have no economic archetype assignment; classification is intentionally not inherited from a sovereign or regional group.
 
+## Milestone 6 — Broaden regional archetype evidence
+
+- Added provisional records for Fiji, Mauritius, Indonesia, Paraguay, South Africa and Denmark, bringing coverage to 28 of 279 mapped entities and 41 source findings.
+- Added Pacific, African, South American and Southeast Asian examples. Denmark records both advanced services and advanced industry to reflect overlapping, evidence-backed structure.
+- Preserved caveats on tourism value-added measures, South Africa's broader diversified economy and Indonesia's slow expansion of higher-productivity manufacturing.
+- Data validation confirmed all 28 IDs are unique, exist in the geography index and have source evidence. Production build and lint passed; browser review confirmed `28/279 · PROVISIONAL` and the Indonesia caveat rendered without console errors.
+- Limitation: 251 boundaries still have no economic archetype assignment. Records remain analytical and provisional.
+
 ## Next milestone
 
-Continue the global archetype evidence review using comparable signals and decide with the owner whether review should be structured as country cohorts. Then begin a separately sourced economic-system dimension.
+Continue to broaden geographic archetype coverage, then implement the separately filterable economic-system dimension using a clearly sourced and reviewed classification.
