@@ -764,5 +764,83 @@
         "finding": "Fish, crustaceans and molluscs make up over 90% of export value, making the export structure sensitive to fish prices and fisheries quotas."
       }
     ]
+  },
+  {
+    "entityId": 1159321173,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [
+      "resource-rentier"
+    ],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "The Bank of Papua New Guinea describes raw commodities as central to exports, with minerals and gas alongside agricultural exports. Selected commodities averaged almost 90% of exports, supporting a primary commodity-export label; the mineral and gas revenues also support a secondary resource-rentier dimension.",
+    "evidence": [
+      {
+        "source": "Bank of Papua New Guinea, International Commodity Price Index methodological note",
+        "referenceYear": 2025,
+        "url": "https://www.bankpng.gov.pg/sites/default/files/2026-10/Methodological%20Note%20on%20the%20Computation%20of%20the%20BPNG-ICPI.pdf",
+        "finding": "The Bank says selected commodities represented almost 90% of exports on average; mineral-sector exports averaged 36% of GDP and non-mineral commodities 7%."
+      },
+      {
+        "source": "Bank of Papua New Guinea, Economic Outlook March 2026",
+        "referenceYear": 2025,
+        "url": "https://www.bankpng.gov.pg/sites/default/files/2026-03/Economic%20Outlook%20March%202026.pdf",
+        "finding": "Strong 2025 export performance was particularly in gold and LNG, with cocoa, palm oil and other agricultural exports also contributing."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320793,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Ghana's exports are highly concentrated in primary commodities across minerals, energy and agriculture. The current export profile supports commodity and agro-export as a broad structural label, while the concentration also leaves the economy exposed to world prices.",
+    "evidence": [
+      {
+        "source": "Ghana Statistical Service, 2024 Trade Full Year Report",
+        "referenceYear": 2024,
+        "url": "https://statsghana.gov.gh/gssmain/fileUpload/Trade/2024_Trade_Full_Year_Report-_25-02-2025_Final_Print.pdf",
+        "finding": "Gold bullion, crude petroleum oils and cocoa beans/paste made up 78.2% of total exports in 2024; gold alone was 55.3%."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320817,
+    "primaryArchetype": "resource-rentier",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Oil production has become dominant in exports and public revenue. The resource-rentier label reflects oil's exceptionally large export and fiscal weight; the non-oil economy is growing rapidly, which is an important caveat to this summary.",
+    "evidence": [
+      {
+        "source": "International Monetary Fund, Guyana 2026 Article IV Consultation",
+        "referenceYear": 2025,
+        "url": "https://www.elibrary.imf.org/view/journals/002/2026/262/article-A001-en.xml",
+        "finding": "The IMF estimates oil exports at about 90% of total exports and oil revenue at around half of central-government revenue in 2025; non-oil GDP also grew about 14%."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321439,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Copper remains Zambia's dominant export and main source of foreign exchange, although official statistics document some diversification into non-traditional exports. The classification reflects the continuing export concentration and includes that diversification caveat.",
+    "evidence": [
+      {
+        "source": "U.S. Geological Survey, Zambia Minerals Yearbook 2024",
+        "referenceYear": 2024,
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/zambia",
+        "finding": "Copper exports represented about 66% of Zambia's goods exports in 2024, and mining and quarrying contributed 17.4% of GDP."
+      },
+      {
+        "source": "Zambia Statistics Agency, The Statistician 2025",
+        "referenceYear": 2024,
+        "url": "https://www.zamstats.gov.zm/wp-content/uploads/2025/07/The-Statistician-June-2025.pdf",
+        "finding": "Traditional exports, primarily copper and cobalt, still represented about two-thirds of total exports in 2024, while non-traditional exports grew to 33.16%."
+      }
+    ]
   }
 ]

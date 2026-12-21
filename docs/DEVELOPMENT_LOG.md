@@ -64,13 +64,19 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Added several resource-export cases across Africa and Central Asia, two Caribbean tourism economies, Argentina’s agro-food export concentration and Ireland’s service-export structure.
 - Recorded the Bahamas’ financial-service overlap and Ireland’s multinational accounting caveat. Nigeria’s oil revenue share was not treated as the only signal; export concentration is also documented.
 - Data validation confirmed unique Natural Earth IDs, geography matches and evidence for each record. Production build and lint passed; browser review confirmed `35/279 · PROVISIONAL` and The Bahamas profile’s secondary financial-hub label and source links, with no console errors.
-- Limitation: 244 boundaries still have no archetype assignment. The evidence cohort is not globally representative.
+- Limitation: 235 boundaries still have no archetype assignment. The evidence cohort is not globally representative.
 
 ## Milestone 8 — Add evidence-backed territory profiles
 
 - Added Puerto Rico, Bermuda, Cayman Islands, Macao and Greenland using sources that describe each entity directly, without copying its sovereign country’s assignment.
 - Covered advanced manufacturing, international finance, visitor-economy scale and fisheries export concentration. Macao’s tourism label is specifically about its visitor economy; it is not described as an island state.
-- Coverage now stands at 40 of 279 entities with 60 source findings. All five records remain provisional and include source years and caveats.
+- Coverage then stood at 40 of 279 entities with 60 source findings. All five records remain provisional and include source years and caveats.
+
+## Milestone 9 — Broaden commodity-export coverage
+
+- Added Papua New Guinea, Ghana, Guyana and Zambia from direct official-source evidence across Oceania, West Africa, South America and Southern Africa.
+- Distinguished general commodity-export concentration from Guyana’s unusually large oil export and fiscal role. Papua New Guinea retains agricultural and mineral/gas export dimensions; Zambia’s diversification trend is stated as a caveat.
+- Coverage now stands at 44 of 279 entities with 66 source findings. All assignments remain provisional.
 
 ## Next milestone
 
