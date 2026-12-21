@@ -14,6 +14,8 @@ import { economicSystemByEntityId, economicSystemClassifications, economicSystem
 import type { EconomicSystemId } from "@/data/economic-systems";
 import { productiveStructureClassifications, productiveStructureTypes, productiveStructuresByEntityId } from "@/data/productive-structures";
 import type { ProductiveStructureId } from "@/data/productive-structures";
+import { formatIndicatorValue, indicatorLabels, indicatorsByEntityId } from "@/data/country-indicators";
+import type { IndicatorId } from "@/data/country-indicators";
 
 type MapLayer = "archetypes" | "regimes" | "systems" | "structures";
 
@@ -156,6 +158,7 @@ function CountryPanel({ entity, onClose }: { entity: GeographicEntity; onClose: 
   const systemClassification = economicSystemByEntityId.get(entity.neId);
   const system = systemClassification ? economicSystems[systemClassification.system] : null;
   const structureClassification = productiveStructuresByEntityId.get(entity.neId);
+  const indicators = indicatorsByEntityId.get(entity.neId);
   const parent = entity.parentId === null ? null : countryById.get(String(entity.parentId));
   const kindLabel: Record<GeographicEntity["kind"], string> = {
     "sovereign-state": "Sovereign state",
@@ -172,9 +175,12 @@ function CountryPanel({ entity, onClose }: { entity: GeographicEntity; onClose: 
       <div className="profile-classification"><span className="section-label">PRODUCTIVE STRUCTURE</span>{structureClassification ? <><div className="structure-tags">{structureClassification.structures.map((id) => <span key={id}><i style={{ background: productiveStructureTypes[id].color }} />{productiveStructureTypes[id].name}</span>)}<span className="provisional-tag">{structureClassification.status.toUpperCase()}</span></div><p className="profile-summary">{structureClassification.rationale}</p><div className="classification-sources">{structureClassification.evidence.map((item) => <a key={`${item.structure}-${item.url}`} href={item.url} target="_blank" rel="noreferrer">{productiveStructureTypes[item.structure].name}: {item.source}{item.referenceYear ? ` · ${item.referenceYear}` : ""} ↗</a>)}</div></> : <div className="unclassified"><span /> No reviewed structure profile yet</div>}</div>
       <div className="profile-classification"><span className="section-label">PRIMARY ECONOMIC ARCHETYPE</span>{archetype ? <div className="profile-archetype"><i style={{ background: archetype.color }} />{archetype.name}<span className="provisional-tag" title={`Reviewed ${classification?.reviewedOn}`}>{classification?.status.toUpperCase()}</span></div> : <div className="unclassified"><span /> Classification pending source review</div>}{classification && <p className="profile-summary">{classification.rationale}</p>}{classification && classification.evidence.length > 0 && <div className="classification-sources">{classification.evidence.map((item) => <a key={item.url} href={item.url} target="_blank" rel="noreferrer">{item.source}{item.referenceYear ? ` · ${item.referenceYear}` : ""} ↗</a>)}</div>}{classification && classification.secondaryArchetypes.length > 0 && <div className="secondary-archetypes"><span>SECONDARY</span>{classification.secondaryArchetypes.map((id) => <span key={id}>{archetypes[id].name}</span>)}</div>}</div>
       <div className="profile-rule" />
-      <div className="section-label indicator-label">KEY INDICATORS <span>AWAITING VERIFIED DATA</span></div>
-      <div className="indicator-grid">{[["Population", "—", "no source"], ["Nominal GDP", "—", "no source"], ["GDP per capita", "—", "no source"], ["Human development", "—", "no source"]].map(([label, value, note]) => <div className="indicator" key={label}><span>{label}</span><b>{value}</b><small>{note}</small></div>)}</div>
-      <div className="panel-note"><span>i</span><p>Figures will appear with their source and reference year. No values are shown until they can be verified.</p></div>
+      <div className="section-label indicator-label">KEY INDICATORS <span>SOURCED WHERE AVAILABLE</span></div>
+      <div className="indicator-grid">{(["population", "nominalGdp", "gdpPerCapita", "hdi", "gdpGrowth"] as IndicatorId[]).map((id) => {
+        const item = indicators?.[id];
+        return <div className="indicator" key={id}><span>{indicatorLabels[id]}</span><b>{item ? formatIndicatorValue(id, item) : "Data unavailable"}</b><small>{item?.year ? `Reference year ${item.year}` : "No sourced observation"}</small>{item?.sourceUrl && item.source ? <a href={item.sourceUrl} target="_blank" rel="noreferrer" title={item.source}>{item.source} ↗</a> : <a className="indicator-source-unavailable">No source record</a>}</div>;
+      })}</div>
+      <div className="panel-note"><span>i</span><p>Each figure shows its source and reference year. Nominal GDP and per-person GDP use current US dollars, so exchange rates affect comparisons.</p></div>
       <div className="panel-actions"><button disabled>EXPAND PROFILE <ArrowUpRight size={13} /></button><button disabled>COMPARE <ArrowDownRight size={13} /></button></div>
     </aside>
   );

@@ -17,6 +17,7 @@ export interface Indicator<T extends number | string = number> {
   unit: string;
   year: number | null;
   source: string | null;
+  sourceUrl?: string | null;
   status: DataStatus;
 }
 

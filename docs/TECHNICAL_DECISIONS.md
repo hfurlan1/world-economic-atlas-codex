@@ -42,6 +42,14 @@
 
 **Tradeoff:** The map highlights one productive category at a time for legibility, while country profiles show all assigned categories. Nine provisional profiles provide a first evidence cohort, not full coverage.
 
+## Initial indicator snapshot
+
+**Decision:** Keep quantitative observations in a dataset separate from classification records. Store the value, unit, source, source URL, reference year and status for each indicator. Display the latest observation available from each source, with its own year.
+
+**Why:** National series do not always update in the same year, and the atlas should disclose each observation's year instead of implying a shared vintage. This first nine-country cohort demonstrates the data flow before geographic coverage expands.
+
+**Tradeoff:** Latest-per-series values improve freshness but can differ in reference year across indicators. The UI shows a year on each value, and source absence remains visible rather than being filled from a parent entity.
+
 ## Initial map interaction
 
 The map uses an in-app MapLibre style with a dark background and local GeoJSON features converted from TopoJSON. No paid basemap or API key is required for this initial view. Selected entities open a side panel while the map remains visible.

@@ -96,4 +96,12 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Added nine provisional multi-label country profiles across eight productive-structure categories, supported by 21 source findings from national statistical agencies and other public institutions.
 - Added an independent map layer and category highlight. A chosen structure combines with archetype, regime and economic-system filters; profiles show all supported structure tags and their source links.
 - Kept entities without reviewed evidence neutral and explained that GDP/value added, export, employment and fiscal measures are distinct signals.
-- Next: expand evidence coverage and begin adding sourced indicator observations without filling gaps by assumption.
+- Next: add a small indicator snapshot to validate values, units, years and source links before broadening coverage.
+
+## Milestone 13 — Add initial sourced indicators
+
+- Added population, nominal GDP, GDP per capita, GDP growth and HDI observations for nine countries in a separate data file.
+- World Bank values use the latest observation available for each series; UNDP HDI values use the 2026 Human Development Report statistical table, reference year 2025. Every card shows its own source and year.
+- Unprofiled entities and unsupported values stay explicitly unavailable; no parent-country values are copied to territories.
+- Production build and lint passed; browser review confirmed country values and source links.
+- Limitation: this is an initial nine-country cohort, not full 279-entity indicator coverage.

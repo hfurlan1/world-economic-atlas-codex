@@ -31,4 +31,6 @@ The index includes `kind`, source-reported names/type, ISO/M49 identifiers and `
 
 ## Missing values
 
+`src/data/country-indicators.json` stores an initial observation set by Natural Earth `entityId`, separate from classification records. Each of its five indicator observations includes value, unit, reference year, source, source URL and status. The initial snapshot covers nine countries; no parent or sovereign values are copied to map units that lack their own supported observation.
+
 Use `null` with `status: "unavailable"` when there is no supported value. Never fill a gap with a guess or silently use a different year. Natural Earth includes contested and indeterminate entities; its default de facto view must be disclosed wherever those relationships matter.
