@@ -1,10 +1,12 @@
 # Data Schema
 
-Source types live in `src/types/atlas.ts`. Geographic geometry is separate from country profile data and is joined by the ISO 3166-1 numeric identifier (M49) where possible.
+Geographic entities are indexed in `src/data/country-index.json`; their geometry is in `public/data/world-entities.topojson`. Natural Earth `NE_ID` is the stable join key because ISO and M49 identifiers can be missing, duplicated or inherited. M49 remains useful for statistical joins where an entity has its own valid code. `src/types/atlas.ts` holds the application classification and indicator types.
+
+The index includes `kind`, source-reported names/type, ISO/M49 identifiers and `parentId`. A null code means the source has no distinct code for that entity; do not copy a parent's code into an independent statistical record. `parentId` records Natural Earth's source association and is not a legal sovereignty judgment.
 
 ## Country profile
 
-- `id`: stable project identifier.
+- `id`: stable project identifier (planned profile key; map entities currently use Natural Earth `NE_ID`).
 - `m49`, `iso2`, `iso3`: geographic and statistical identifiers when available.
 - `name`: display name.
 - `kind`: sovereign state, dependent territory, special administrative region or other entity.
@@ -17,4 +19,4 @@ Source types live in `src/types/atlas.ts`. Geographic geometry is separate from 
 
 ## Missing values
 
-Use `null` with `status: "unavailable"` when there is no supported value. Never fill a gap with a guess or silently use a different year.
+Use `null` with `status: "unavailable"` when there is no supported value. Never fill a gap with a guess or silently use a different year. Natural Earth includes contested and indeterminate entities; its default de facto view must be disclosed wherever those relationships matter.

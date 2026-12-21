@@ -4,7 +4,8 @@ import { useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import { ArrowDownRight, ArrowUpRight, ChevronDown, CircleHelp, Compass, Globe2, Layers3, RotateCcw, Search, X } from "lucide-react";
 import { archetypes, exampleClassifications } from "@/data/taxonomy";
-import { countryIndex } from "@/data/geography";
+import { countryById, countryIndex } from "@/data/geography";
+import type { GeographicEntity } from "@/data/geography";
 import type { ArchetypeId } from "@/types/atlas";
 
 const WorldMap = dynamic(() => import("@/components/world-map"), {
@@ -19,6 +20,7 @@ export default function AtlasApp() {
   const ids = useMemo(() => Object.keys(exampleClassifications), []);
   const matchingCount = active.length ? ids.filter((id) => active.includes(exampleClassifications[id])).length : countryIndex.length;
   const searchResults = search.trim().length > 1 ? countryIndex.filter((country) => country.name.toLowerCase().includes(search.trim().toLowerCase())).slice(0, 6) : [];
+  const selectedEntity = selected ? countryById.get(selected.id) : undefined;
 
   function toggle(id: ArchetypeId) {
     setActive((current) => current.includes(id) ? current.filter((item) => item !== id) : [...current, id]);
@@ -44,7 +46,7 @@ export default function AtlasApp() {
           <div className="side-heading"><div><span className="eyebrow">EXPLORE THE WORLD</span><h1>Economic<br /><em>landscapes.</em></h1></div><Compass size={22} strokeWidth={1.3} /></div>
           <p className="intro-copy">A living atlas of the systems, structures and forces shaping national economies.</p>
 
-          <div className="search-wrap"><div className="search-box"><Search size={15} /><input aria-label="Search countries" placeholder="Find a country or territory" value={search} onChange={(event) => setSearch(event.target.value)} /><kbd>⌘ K</kbd></div>{searchResults.length > 0 && <div className="search-results">{searchResults.map((country) => <button key={country.id} onClick={() => { setSelected(country); setSearch(""); }}>{country.name}<span>↗</span></button>)}</div>}{search.length > 1 && searchResults.length === 0 && <div className="search-results"><span>No matching boundary in this map dataset.</span></div>}</div>
+          <div className="search-wrap"><div className="search-box"><Search size={15} /><input aria-label="Search countries" placeholder="Find a country or territory" value={search} onChange={(event) => setSearch(event.target.value)} /><kbd>⌘ K</kbd></div>{searchResults.length > 0 && <div className="search-results">{searchResults.map((country) => <button key={country.neId} onClick={() => { setSelected({ id: String(country.neId), name: country.name }); setSearch(""); }}>{country.name}<span>↗</span></button>)}</div>}{search.length > 1 && searchResults.length === 0 && <div className="search-results"><span>No matching boundary in this map dataset.</span></div>}</div>
 
           <div className="filter-section">
             <div className="section-label"><span>MAP LAYER</span><span className="layer-active"><Layers3 size={12} /> ARCHETYPES</span></div>
@@ -71,8 +73,8 @@ export default function AtlasApp() {
           <div className="map-topline"><span><span className="tiny-rule" /> WORLD / ECONOMIC SYSTEMS</span><span>MAP 01 <b>—</b> 10 ARCHETYPES</span></div>
           <div className="map-caption"><span className="caption-index">01</span><span><b>One world, many economies.</b><small>Patterns emerge when we look across borders.</small></span></div>
           <div className="map-tools"><button onClick={() => setSelected(null)} title="Return to global view"><Globe2 size={15} /></button></div>
-          <div className="map-attribution">BOUNDARIES: NATURAL EARTH · 1:110M · GENERALIZED</div>
-          {selected && <CountryPanel id={selected.id} name={selected.name} onClose={() => setSelected(null)} />}
+          <div className="map-attribution">BOUNDARIES: NATURAL EARTH · 1:10M · SIMPLIFIED</div>
+          {selected && selectedEntity && <CountryPanel entity={selectedEntity} onClose={() => setSelected(null)} />}
           <div className="map-footer"><span><i /> {matchingCount} {active.length ? "EXAMPLE MATCHES" : "BOUNDARIES"}</span><span>CLASSIFICATION LAYER <b>·</b> DATA COVERAGE IN PROGRESS</span><span>REFERENCE: —</span></div>
         </section>
       </section>
@@ -81,13 +83,20 @@ export default function AtlasApp() {
   );
 }
 
-function CountryPanel({ id, name, onClose }: { id: string; name: string; onClose: () => void }) {
-  const archetypeId = exampleClassifications[id];
+function CountryPanel({ entity, onClose }: { entity: GeographicEntity; onClose: () => void }) {
+  const archetypeId = entity.m49 ? exampleClassifications[entity.m49] : undefined;
   const archetype = archetypeId ? archetypes[archetypeId] : null;
+  const parent = entity.parentId === null ? null : countryById.get(String(entity.parentId));
+  const kindLabel: Record<GeographicEntity["kind"], string> = {
+    "sovereign-state": "Sovereign state",
+    "dependent-territory": "Territory",
+    "special-administrative-region": "Special administrative region",
+    other: "Other geographic entity",
+  };
   return (
-    <aside className="country-panel" aria-label={`${name} profile`}>
-      <div className="panel-top"><span>COUNTRY PROFILE <b>·</b> {id}</span><button onClick={onClose} aria-label="Close profile"><X size={16} /></button></div>
-      <div className="profile-title"><span className="profile-kicker">GEOGRAPHIC PROFILE</span><h2>{name}</h2><p>{archetype ? "Sovereign state" : "Geographic entity"} <span>·</span> World atlas boundary</p></div>
+    <aside className="country-panel" aria-label={`${entity.name} profile`}>
+      <div className="panel-top"><span>GEOGRAPHIC PROFILE <b>·</b> {entity.iso3 ?? `NE ${entity.neId}`}</span><button onClick={onClose} aria-label="Close profile"><X size={16} /></button></div>
+      <div className="profile-title"><span className="profile-kicker">GEOGRAPHIC PROFILE</span><h2>{entity.name}</h2><p>{kindLabel[entity.kind]}{parent ? <> <span>·</span> Natural Earth lists under {parent.name}</> : null}</p></div>
       <div className="profile-classification"><span className="section-label">PRIMARY ECONOMIC ARCHETYPE</span>{archetype ? <div className="profile-archetype"><i style={{ background: archetype.color }} />{archetype.name}<span className="provisional-tag">EXAMPLE</span></div> : <div className="unclassified"><span /> Classification pending source review</div>}</div>
       {archetype && <p className="profile-summary">{archetype.description}</p>}
       <div className="profile-rule" />

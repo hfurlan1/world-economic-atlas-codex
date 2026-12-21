@@ -8,13 +8,15 @@
 
 **Alternatives considered:** A plain React/Vite app would also support the map, but the product specification names Next.js and Vercel. A server-rendered map component is not appropriate because WebGL needs a browser.
 
-## Initial geographic data
+## Geographic data and entity index
 
-**Decision:** Start with the `world-atlas` Natural Earth 1:110m country boundaries packaged with the app.
+**Decision:** Bundle Natural Earth 5.1.1 1:10m Admin 0 country boundaries and supplement them with separate map units not already represented. The current prepared layer has 279 entities. Keep the simplified geometry in TopoJSON and a compact searchable entity index in JSON, joined by Natural Earth `NE_ID`.
 
-**Why:** It avoids a paid map service and an external tile-server dependency for the initial global view. M49/ISO numeric identifiers can be joined to a future country data index.
+**Why:** It represents more islands and territories than the former 1:110m package while avoiding a paid map service or runtime tile-server dependency. Stable Natural Earth IDs support selection even when ISO or M49 codes are absent or inherited from a parent.
 
-**Tradeoff:** Small territories are omitted or generalized at this scale. The data is suitable for global context, not regional detail. Replace or supplement it with a more detailed, documented boundary source before claiming complete territory coverage.
+**Tradeoffs:** The 1:10m source remains cartographically generalized, and 8% keep-shapes simplification is applied for browser performance. Natural Earth documents a de facto default view for disputed boundaries. Parent relationships and labels in this interface describe Natural Earth's source associations, not a legal determination. Review these cases before publishing political or sovereignty analysis.
+
+**Alternatives considered:** The old `world-atlas` package is much lighter but omits many separate territories. External hosted tiles would add network and service dependencies. Natural Earth map units alone split some constituent units that the atlas should keep together, such as the United Kingdom, so they are only used as supplements.
 
 ## Data integrity
 

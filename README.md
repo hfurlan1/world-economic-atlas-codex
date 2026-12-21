@@ -10,7 +10,7 @@ An interactive atlas for exploring economic systems, productive structures and d
 - MapLibre GL JS for the interactive map.
 - Recharts for future indicator charts.
 - Lucide React for interface icons.
-- Natural Earth country boundaries distributed in the `world-atlas` package.
+- Natural Earth 1:10m country and supplementary map-unit boundaries, stored locally as TopoJSON.
 
 ## Requirements
 
@@ -39,6 +39,6 @@ The build step prepares the production version; `npm start` serves that build lo
 
 ## Current scope
 
-The first milestone provides the map experience and project structure. The included generalized world boundaries are not a complete territory dataset. A few archetype examples shown on the map come from the product specification and are explicitly provisional. Country indicators remain blank until source-backed records are added.
+The current map contains 279 country and territory boundaries from Natural Earth 5.1.1. Boundaries are simplified for web display and are not legal or survey-grade borders. A few archetype examples shown on the map come from the product specification and are explicitly provisional. Country indicators remain blank until source-backed records are added.
 
 See [docs/MASTER_SPEC.md](docs/MASTER_SPEC.md), [docs/TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md), and [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) for project details.

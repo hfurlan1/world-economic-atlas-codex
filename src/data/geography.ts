@@ -1,8 +1,25 @@
-import { feature } from "topojson-client";
-import type { FeatureCollection, Geometry } from "geojson";
-import topology from "world-atlas/countries-110m.json";
+import entities from "@/data/country-index.json";
 
-export type CountryFeature = { id?: string | number; properties?: { name?: string }; type: string; geometry: Geometry };
-const world = topology as unknown as { objects: { countries: never } };
-export const countryFeatures = feature(topology as never, world.objects.countries) as unknown as FeatureCollection & { features: CountryFeature[] };
-export const countryIndex = countryFeatures.features.map((item) => ({ id: String(item.id), name: item.properties?.name ?? "Unknown entity" }));
+export type GeographicKind = "sovereign-state" | "dependent-territory" | "special-administrative-region" | "other";
+
+export interface GeographicEntity {
+  neId: number;
+  name: string;
+  nameLong: string;
+  iso3: string | null;
+  iso2: string | null;
+  m49: string | null;
+  sovereignName: string;
+  adminName: string;
+  sovereignCode: string | null;
+  sourceType: string;
+  sourceLevel: number | null;
+  kind: GeographicKind;
+  continent: string | null;
+  subregion: string | null;
+  wikidataId: string | null;
+  parentId: number | null;
+}
+
+export const countryIndex = entities as GeographicEntity[];
+export const countryById = new Map(countryIndex.map((entity) => [String(entity.neId), entity]));
