@@ -3,8 +3,9 @@
 import { useState } from "react";
 import dynamic from "next/dynamic";
 import { ArrowDownRight, ArrowUpRight, ChevronDown, CircleHelp, Compass, Globe2, Layers3, RotateCcw, Search, X } from "lucide-react";
-import { archetypes, exampleClassifications } from "@/data/taxonomy";
+import { archetypes } from "@/data/taxonomy";
 import { countryById, countryIndex } from "@/data/geography";
+import { economicClassificationByEntityId, matchesArchetypeFilter } from "@/data/economic-classifications";
 import type { GeographicEntity } from "@/data/geography";
 import type { ArchetypeId } from "@/types/atlas";
 import { politicalRegimeByEntityId, politicalRegimes, politicalRegimeSource, politicalRegimeSourceUrl, politicalRegimeYear } from "@/data/political-regime";
@@ -21,9 +22,9 @@ export default function AtlasApp() {
   const [activeRegimes, setActiveRegimes] = useState<PoliticalRegimeId[]>([]);
   const [search, setSearch] = useState("");
   const matchingCount = countryIndex.filter((entity) => {
-    const archetype = entity.m49 ? exampleClassifications[entity.m49] : undefined;
+    const classification = economicClassificationByEntityId.get(entity.neId);
     const regime = politicalRegimeByEntityId.get(entity.neId);
-    return (!active.length || Boolean(archetype && active.includes(archetype)))
+    return matchesArchetypeFilter(classification, active)
       && (!activeRegimes.length || Boolean(regime && activeRegimes.includes(regime)));
   }).length;
   const searchResults = search.trim().length > 1 ? countryIndex.filter((country) => country.name.toLowerCase().includes(search.trim().toLowerCase())).slice(0, 6) : [];
@@ -104,8 +105,8 @@ export default function AtlasApp() {
 }
 
 function CountryPanel({ entity, onClose }: { entity: GeographicEntity; onClose: () => void }) {
-  const archetypeId = entity.m49 ? exampleClassifications[entity.m49] : undefined;
-  const archetype = archetypeId ? archetypes[archetypeId] : null;
+  const classification = economicClassificationByEntityId.get(entity.neId);
+  const archetype = classification ? archetypes[classification.primaryArchetype] : null;
   const regimeId = politicalRegimeByEntityId.get(entity.neId);
   const regime = regimeId ? politicalRegimes[regimeId] : null;
   const parent = entity.parentId === null ? null : countryById.get(String(entity.parentId));
@@ -120,8 +121,7 @@ function CountryPanel({ entity, onClose }: { entity: GeographicEntity; onClose: 
       <div className="panel-top"><span>GEOGRAPHIC PROFILE <b>·</b> {entity.iso3 ?? `NE ${entity.neId}`}</span><button onClick={onClose} aria-label="Close profile"><X size={16} /></button></div>
       <div className="profile-title"><span className="profile-kicker">GEOGRAPHIC PROFILE</span><h2>{entity.name}</h2><p>{kindLabel[entity.kind]}{parent ? <> <span>·</span> Natural Earth lists under {parent.name}</> : null}</p></div>
       <div className="profile-classification regime-profile"><span className="section-label">POLITICAL REGIME · {politicalRegimeYear}</span>{regime ? <div className="profile-archetype"><i style={{ background: regime.color }} />{regime.name}</div> : <div className="unclassified"><span /> No {politicalRegimeYear} regime value in source</div>}<small className="classification-source"><a href={politicalRegimeSourceUrl} target="_blank" rel="noreferrer">{politicalRegimeSource} ↗</a></small></div>
-      <div className="profile-classification"><span className="section-label">PRIMARY ECONOMIC ARCHETYPE</span>{archetype ? <div className="profile-archetype"><i style={{ background: archetype.color }} />{archetype.name}<span className="provisional-tag">EXAMPLE</span></div> : <div className="unclassified"><span /> Classification pending source review</div>}</div>
-      {archetype && <p className="profile-summary">{archetype.description}</p>}
+      <div className="profile-classification"><span className="section-label">PRIMARY ECONOMIC ARCHETYPE</span>{archetype ? <div className="profile-archetype"><i style={{ background: archetype.color }} />{archetype.name}<span className="provisional-tag" title={`Reviewed ${classification?.reviewedOn}`}>{classification?.status.toUpperCase()}</span></div> : <div className="unclassified"><span /> Classification pending source review</div>}{classification && <p className="profile-summary">{classification.rationale}</p>}{classification && classification.evidence.length > 0 && <div className="classification-sources">{classification.evidence.map((item) => <a key={item.url} href={item.url} target="_blank" rel="noreferrer">{item.source}{item.referenceYear ? ` · ${item.referenceYear}` : ""} ↗</a>)}</div>}{classification && classification.secondaryArchetypes.length > 0 && <div className="secondary-archetypes"><span>SECONDARY</span>{classification.secondaryArchetypes.map((id) => <span key={id}>{archetypes[id].name}</span>)}</div>}</div>
       <div className="profile-rule" />
       <div className="section-label indicator-label">KEY INDICATORS <span>AWAITING VERIFIED DATA</span></div>
       <div className="indicator-grid">{[["Population", "—", "no source"], ["Nominal GDP", "—", "no source"], ["GDP per capita", "—", "no source"], ["Human development", "—", "no source"]].map(([label, value, note]) => <div className="indicator" key={label}><span>{label}</span><b>{value}</b><small>{note}</small></div>)}</div>

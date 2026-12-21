@@ -32,6 +32,15 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Kept regime type separate from institutional structure; political labels are not inferred from constitutions or economic archetypes.
 - Limitation: name-based source joins use a small explicit alias list. The data module exposes unmatched source names for coverage review. Structural political fields, economic system, productive structure and full economic archetype review remain future work.
 
+## Milestone 4 — Evidence-backed economic examples
+
+- Replaced the M49-to-colour example map with structured economic-classification records keyed by Natural Earth `NE_ID`.
+- Added a provisional rationale, review date and one or more source findings to each of the specification's ten initial country examples.
+- Added a secondary archetype to North Korea to represent the documented overlap with state socialism; primary archetypes still determine map colour, and filters include primary and secondary assignments.
+- Country profiles now show the provisional status, rationale and source links. The UI does not describe these analytical labels as official classifications.
+- Added category evidence criteria and caveats. India remains provisional because recent manufacturing growth coexists with evidence of slow structural transition; a single annual increase is not treated as proof of an industrializing trend.
+- Limitation: the evidence review covers only ten examples and is not full-world archetype coverage. Statistical indicator values remain unpopulated.
+
 ## Next milestone
 
-Review political source name matches and coverage, then add the economic-system dimension with a documented source and decision method before integrating sector-based productive-structure indicators.
+Expand the economic archetype review to more countries using comparable trade, sectoral and ownership evidence. Then implement a separately sourced economic-system dimension.

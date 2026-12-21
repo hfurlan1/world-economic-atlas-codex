@@ -12,17 +12,3 @@ export const archetypes: Record<ArchetypeId, { name: string; color: string; desc
   "emerging-industrializing": { name: "Emerging industrializing", color: "#b2859c", description: "Industrial expansion and structural transformation are underway." },
   "advanced-services": { name: "Advanced services", color: "#69a5ae", description: "Knowledge-intensive and high-value services are prominent." },
 };
-
-// Illustrative examples come from the owner's specification and need sourced review before being treated as final classifications.
-export const exampleClassifications: Record<string, ArchetypeId> = {
-  "156": "state-capitalism",
-  "192": "state-socialism",
-  "408": "centralized-authoritarian",
-  "462": "tourism-island",
-  "682": "resource-rentier",
-  "702": "financial-trade-hub",
-  "276": "advanced-industrial",
-  "076": "commodity-agro-export",
-  "356": "emerging-industrializing",
-  "756": "advanced-services",
-};

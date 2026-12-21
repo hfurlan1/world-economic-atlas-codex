@@ -20,9 +20,11 @@
 
 ## Data integrity
 
-**Decision:** Keep all statistical values unavailable until a record includes its value, unit, reference year, source and status. Mark classifications derived solely from examples in the product specification as provisional.
+**Decision:** Keep statistical values unavailable until a record includes its value, unit, reference year, source and status. Keep economic archetypes provisional even when evidence is documented, because the archetypes are the atlas's synthesis and not an institution's published labels. Store each archetype record by Natural Earth `NE_ID` with one primary, up to two secondary categories, a rationale, review date and source evidence.
 
 **Why:** A blank value is more trustworthy than a plausible-looking invented value. Analytical categories also need a rationale and review source.
+
+**Tradeoff:** A ten-entity evidence cohort improves explainability but leaves most of the map without an economic archetype. Unclassified entities remain neutral instead of inheriting a category from a broad country grouping.
 
 ## Initial map interaction
 

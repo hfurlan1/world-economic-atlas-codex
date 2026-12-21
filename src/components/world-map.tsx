@@ -6,7 +6,8 @@ import { setWorkerUrl } from "maplibre-gl";
 import type { Map as MapLibreMap } from "maplibre-gl";
 import { feature } from "topojson-client";
 import type { FeatureCollection, Geometry, GeoJsonProperties } from "geojson";
-import { archetypes, exampleClassifications } from "@/data/taxonomy";
+import { archetypes } from "@/data/taxonomy";
+import { economicClassificationByEntityId, matchesArchetypeFilter } from "@/data/economic-classifications";
 import type { ArchetypeId } from "@/types/atlas";
 import { politicalRegimeByEntityId, politicalRegimes } from "@/data/political-regime";
 import type { PoliticalRegimeId } from "@/data/political-regime";
@@ -54,7 +55,11 @@ export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, 
           return {
             ...item,
             id: neId,
-            properties: { ...item.properties, politicalRegime: politicalRegimeByEntityId.get(neId) ?? null },
+            properties: {
+              ...item.properties,
+              politicalRegime: politicalRegimeByEntityId.get(neId) ?? null,
+              primaryArchetype: economicClassificationByEntityId.get(neId)?.primaryArchetype ?? null,
+            },
           };
         });
         const sourceData = { ...collection, features: identifiedFeatures };
@@ -73,17 +78,17 @@ export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, 
                 "electoral-democracy", politicalRegimes["electoral-democracy"].color,
                 "liberal-democracy", politicalRegimes["liberal-democracy"].color,
                 "#25343a"],
-              ["match", ["to-string", ["get", "m49"]],
-                "156", archetypes["state-capitalism"].color,
-                "192", archetypes["state-socialism"].color,
-                "408", archetypes["centralized-authoritarian"].color,
-                "462", archetypes["tourism-island"].color,
-                "682", archetypes["resource-rentier"].color,
-                "702", archetypes["financial-trade-hub"].color,
-                "276", archetypes["advanced-industrial"].color,
-                "076", archetypes["commodity-agro-export"].color,
-                "356", archetypes["emerging-industrializing"].color,
-                "756", archetypes["advanced-services"].color,
+              ["match", ["get", "primaryArchetype"],
+                "state-capitalism", archetypes["state-capitalism"].color,
+                "state-socialism", archetypes["state-socialism"].color,
+                "centralized-authoritarian", archetypes["centralized-authoritarian"].color,
+                "tourism-island", archetypes["tourism-island"].color,
+                "resource-rentier", archetypes["resource-rentier"].color,
+                "financial-trade-hub", archetypes["financial-trade-hub"].color,
+                "advanced-industrial", archetypes["advanced-industrial"].color,
+                "commodity-agro-export", archetypes["commodity-agro-export"].color,
+                "emerging-industrializing", archetypes["emerging-industrializing"].color,
+                "advanced-services", archetypes["advanced-services"].color,
                 "#25343a"]],
             "fill-opacity": ["case", ["boolean", ["feature-state", "selected"], false], 0.96, ["boolean", ["feature-state", "matches-filter"], true], 0.72, 0.2],
           },
@@ -141,10 +146,9 @@ export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, 
     if (!instance || !countries.length || !instance.isStyleLoaded()) return;
     for (const item of countries) {
       if (item.id !== undefined) {
-        const m49 = String(item.properties?.m49 ?? "");
-        const category = exampleClassifications[m49];
+        const classification = economicClassificationByEntityId.get(Number(item.id));
         const regime = item.properties?.politicalRegime as PoliticalRegimeId | null;
-        const matches = (!activeArchetypes.length || Boolean(category && activeArchetypes.includes(category)))
+        const matches = matchesArchetypeFilter(classification, activeArchetypes)
           && (!activeRegimes.length || Boolean(regime && activeRegimes.includes(regime)));
         instance.setFeatureState({ source: "countries", id: item.id }, { "matches-filter": matches, "political-regime-layer": activeRegimes.length > 0 });
       }

@@ -1,0 +1,107 @@
+[
+  {
+    "entityId": 1159320471,
+    "primaryArchetype": "state-capitalism",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "The scale of state-owned enterprises and their role across commercial sectors support state capitalism as the leading analytical archetype. This is a synthesis, not an official country label.",
+    "evidence": [{"source": "OECD, Ownership and Governance of State-Owned Enterprises 2026", "referenceYear": 2024, "url": "https://www.oecd.org/en/publications/ownership-and-governance-of-state-owned-enterprises-2026_b72bf04c-en/full-report/the-global-soe-landscape_a93aa2f6.html", "finding": "The OECD dataset identifies 17,588 Chinese SOEs in 2024 and attributes 62% of global non-financial SOE assets to China."}]
+  },
+  {
+    "entityId": 1159320527,
+    "primaryArchetype": "state-socialism",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "The constitutional framework identifies a socialist economy, public ownership of the fundamental means of production and planned economic direction. Reports of market openings in 2026 mean the label should remain under review.",
+    "evidence": [
+      {"source": "Constitute Project, Constitution of Cuba (2019), Article 18", "referenceYear": 2019, "url": "https://www.constituteproject.org/constitution/Cuba_2019?lang=en", "finding": "The constitution describes a socialist economic system, public ownership of fundamental production and planned direction of the economy."},
+      {"source": "Associated Press, Cuba's economic measures aimed at opening the economy", "referenceYear": 2026, "url": "https://apnews.com/article/758f2199c867472e05e585ccc54a269f", "finding": "The report describes measures that further decentralize Cuba's state-run economy and expand private economic activity."}
+    ]
+  },
+  {
+    "entityId": 1159321181,
+    "primaryArchetype": "centralized-authoritarian",
+    "secondaryArchetypes": ["state-socialism"],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Published sources describe a centrally planned economy with state control over production and allocation, and a restricted international economic orientation. State socialism is retained as a secondary fit because the same evidence supports both dimensions.",
+    "evidence": [
+      {"source": "OECD Economic Surveys: Korea 2026", "referenceYear": 2026, "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-korea-2026_6b87f585-en/full-report/future-proofing-macroeconomic-policies_0ae08ad5-en.html", "finding": "The OECD describes North Korea as centrally planned, with state control of production, distribution and resource allocation."},
+      {"source": "National Atlas of Korea, North Korea's economic system", "referenceYear": 2022, "url": "https://nationalatlas.ngii.go.kr/pages/page_3877.php", "finding": "The atlas describes centralized planning and a historically closed production and consumption system."}
+    ]
+  },
+  {
+    "entityId": 1159321053,
+    "primaryArchetype": "tourism-island",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Tourism has an unusually large direct contribution to GDP and public revenue for this island economy, supporting the tourism-dependent archetype.",
+    "evidence": [{"source": "Maldives Ministry of Tourism, Tourism Yearbook 2025", "referenceYear": 2024, "url": "https://tourism.gov.mv/dms/document/629df33203a52282d500db5cb605788b.pdf", "finding": "The yearbook reports tourism at 22.5% of GDP and over one-third of government revenue in 2024."}]
+  },
+  {
+    "entityId": 1159321225,
+    "primaryArchetype": "resource-rentier",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Hydrocarbon receipts remain a major source of government revenue, even as non-oil revenue and diversification have grown.",
+    "evidence": [{"source": "Saudi Ministry of Finance, Year-End Budget Performance Report FY2024", "referenceYear": 2024, "url": "https://www.mof.gov.sa/documents/328541/438613/END-Bud%2B2024%2BEng%2B290625%2BFINAL.pdf/b00f71b9-3e1b-c121-0813-e9e1d7b92118", "finding": "Oil revenue was about SAR 757 billion versus SAR 502 billion in non-oil revenue, about 60% of total revenue."}]
+  },
+  {
+    "entityId": 1159321247,
+    "primaryArchetype": "financial-trade-hub",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Large cross-border banking exposures and extensive international services trade support the financial and trade hub archetype.",
+    "evidence": [
+      {"source": "International Monetary Fund, Financial Interconnectedness in Asia and the Pacific", "referenceYear": 2024, "url": "https://www.elibrary.imf.org/view/journals/018/2025/114/article-A001-en.xml", "finding": "Singapore is described as an international financial centre; banking-sector assets were 512% of GDP in December 2024."},
+      {"source": "Singapore Department of Statistics, International Trade in Services 2024", "referenceYear": 2024, "url": "https://www.singstat.gov.sg/tis", "finding": "Singapore published broad international services export and import data for 2024."}
+    ]
+  },
+  {
+    "entityId": 1159320539,
+    "primaryArchetype": "advanced-industrial",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Manufacturing has a comparatively large value-added share and Germany's export value added is concentrated in complex manufacturing industries such as vehicles and machinery.",
+    "evidence": [
+      {"source": "Destatis, Gross value added manufacturing 2025", "referenceYear": 2025, "url": "https://www.destatis.de/Europa/EN/Topic/Industry-trade-services/Industry_GVA.html", "finding": "Manufacturing generated 19.4% of German gross value added in 2025, above the EU average reported on the same page."},
+      {"source": "OECD, Trade in Value Added country notes: Germany", "referenceYear": 2024, "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/trade-in-value-added-country-notes_b71e7fb9/germany_7d874967/a3a3149f-en.pdf", "finding": "Motor vehicles and machinery were among the leading industries in domestic value added embodied in exports."}
+    ]
+  },
+  {
+    "entityId": 1159320441,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Agricultural and food commodities make up a large share of exports and shape Brazil's role in international trade.",
+    "evidence": [{"source": "OECD, Agricultural Policy Monitoring and Evaluation 2026: Brazil", "referenceYear": 2024, "url": "https://www.oecd.org/en/publications/agricultural-policy-monitoring-and-evaluation-2026_2c7f3be1-en/full-report/brazil_c2dfcfbb.html", "finding": "Agro-food exports accounted for 42.9% of Brazil's total exports in 2024."}]
+  },
+  {
+    "entityId": 1159320847,
+    "primaryArchetype": "emerging-industrializing",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Recent registered-manufacturing output and employment growth supports an industrializing signal. The manufacturing share of GVA has not changed significantly and the World Bank describes broader structural transformation as slow, so this remains a tentative assignment.",
+    "evidence": [
+      {"source": "India Ministry of Statistics and Programme Implementation, Annual Survey of Industries 2024-25", "referenceYear": 2025, "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2316981&lang=1&reg=48", "finding": "Registered manufacturing industrial output grew 7.81% and employment grew 7.19% in FY2024-25."},
+      {"source": "World Bank, India Country Economic Memorandum 2024", "referenceYear": 2023, "url": "https://documents1.worldbank.org/curated/en/099022725232041885/pdf/P175027-38446b18-85d1-45c2-8628-9662d283ed24.pdf", "finding": "The report says India's movement of workers from agriculture into manufacturing and higher-productivity activities has been relatively slow."}
+    ]
+  },
+  {
+    "entityId": 1159320491,
+    "primaryArchetype": "advanced-services",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Services account for more than 70% of gross value added, supporting the advanced-services archetype; the label is still an analytical judgement about service sophistication.",
+    "evidence": [{"source": "Swiss State Secretariat for Economic Affairs, Trade in Services Policy", "referenceYear": null, "url": "https://www.seco.admin.ch/en/trade-in-services-policy", "finding": "SECO describes services as a central driver of the Swiss economy and reports more than 70% of gross value added."}]
+  }
+]

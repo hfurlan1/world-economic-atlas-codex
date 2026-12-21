@@ -15,7 +15,22 @@ The ten categories and descriptions below follow the product specification. They
 | emerging-industrializing | Emerging industrializing economies | `#b2859c` |
 | advanced-services | Advanced service economies | `#69a5ae` |
 
-The named country examples currently colored on the map are copied from the product specification. They are illustrations only, not evidence-based final assignments. Each assignment must be reviewed and recorded with a rationale, source and review date before being treated as verified. An entity may have one primary and up to two secondary archetypes; use no classification when evidence is insufficient.
+Economic archetypes are the atlas's analytical judgements, not labels published by the cited institutions. The initial ten examples come from the product specification and now have provisional assignments with a rationale, dated evidence and caveats in `src/data/economic-classifications.json`. They remain provisional until the owner reviews the methodology and broader country coverage. Each entity may have one primary and up to two secondary archetypes. Use no classification when evidence is insufficient.
+
+The present review uses the following evidence signals, adapted to each category rather than treated as a single scoring model:
+
+- State capitalism: documented scale and strategic role of state-owned enterprises in commercial sectors.
+- State socialism: predominant public ownership and planned economic direction, checked against current evidence of market reforms.
+- Centralized authoritarian: centralized control of production/allocation and limited integration, with political evidence treated as a separate supporting dimension.
+- Tourism-dependent island: tourism's contribution to output, public revenue and/or employment, interpreted in the context of island geography.
+- Resource-rentier: resource revenue's role in exports or public finances, with diversification considered as a caveat.
+- Financial and trade hub: cross-border finance, trade, logistics or service flows that are outsized relative to the economy.
+- Advanced industrial: manufacturing scale, complexity, productivity and high-value industrial exports.
+- Commodity and agro-export: concentration of exports in primary agricultural, mineral or energy goods.
+- Emerging industrializing: sustained evidence of manufacturing expansion, employment and structural change; one-year output growth alone is insufficient.
+- Advanced services: large and sophisticated high-value service activities; a high service share alone is not sufficient evidence of sophistication.
+
+Evidence can support more than one category. The primary archetype is the best-supported overall fit; secondary categories record substantial overlapping structures. The current ten records are an initial review cohort and do not imply full country coverage.
 
 ## Political regime categories
 

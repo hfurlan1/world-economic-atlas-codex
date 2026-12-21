@@ -8,6 +8,10 @@ The index includes `kind`, source-reported names/type, ISO/M49 identifiers and `
 
 `src/data/political-regime-2025.json` stores the 2025 Regimes of the World labels with dataset year/source metadata. `src/data/political-regime.ts` joins source names to Natural Earth IDs using normalized display names and an explicit alias table. Unmatched source names are exposed for verification; entities with no source value stay unclassified. The UI and map use the original four source labels and retain the 2025 reference year. This field is separate from institutional structure and the economic archetypes.
 
+## Economic archetype record
+
+`src/data/economic-classifications.json` is keyed by Natural Earth `entityId`. Each record stores one `primaryArchetype`, zero to two `secondaryArchetypes`, `status`, `reviewedOn`, a concise rationale and source evidence. Each evidence item has a source name, URL, reference year (or `null` when the source does not specify one) and a short factual finding. The status remains provisional because archetypes are the atlas's synthesis rather than an official source category. The map colors by the primary category; filters match both primary and secondary categories.
+
 ## Country profile
 
 - `id`: stable project identifier (planned profile key; map entities currently use Natural Earth `NE_ID`).
