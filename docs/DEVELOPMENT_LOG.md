@@ -78,6 +78,12 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Distinguished general commodity-export concentration from Guyana’s unusually large oil export and fiscal role. Papua New Guinea retains agricultural and mineral/gas export dimensions; Zambia’s diversification trend is stated as a caveat.
 - Coverage now stands at 44 of 279 entities with 66 source findings. All assignments remain provisional.
 
+## Milestone 10 — Add tourism, export and industrial cases
+
+- Added Iceland, Ethiopia and Morocco using OECD, IMF and national statistical office evidence. The three records cover a tourism-led island economy, a concentrated agricultural-and-gold export basket, and an export-oriented automotive ecosystem.
+- Kept the Iceland label provisional because tourism is influential but contributes under one-tenth of GDP; the profile also records its much larger employment and service-export role.
+- Coverage now stands at 47 of 279 entities with 70 source findings.
+
 ## Next milestone
 
-Continue reviewing underrepresented regions and archetypes, then implement the separately filterable economic-system dimension with clearly sourced and reviewed classifications.
+Continue balancing evidence-backed profiles across regions and archetypes; then implement the separately filterable economic-system dimension with clear sourcing and review.

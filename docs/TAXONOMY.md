@@ -30,7 +30,7 @@ The present review uses the following evidence signals, adapted to each category
 - Emerging industrializing: sustained evidence of manufacturing expansion, employment and structural change; one-year output growth alone is insufficient.
 - Advanced services: large and sophisticated high-value service activities; a high service share alone is not sufficient evidence of sophistication.
 
-Evidence can support more than one category. The primary archetype is the best-supported overall fit; secondary categories record substantial overlapping structures. The current 44 records are an initial review cohort and do not imply full country coverage. Source years differ, and some indicators describe public revenue, export mix, employment or broad sector shares rather than the complete economy; each profile includes the relevant caveats.
+Evidence can support more than one category. The primary archetype is the best-supported overall fit; secondary categories record substantial overlapping structures. The current 47 records are an initial review cohort and do not imply full country coverage. Source years differ, and some indicators describe public revenue, export mix, employment or broad sector shares rather than the complete economy; each profile includes the relevant caveats.
 
 ## Political regime categories
 

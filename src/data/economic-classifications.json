@@ -842,5 +842,59 @@
         "finding": "Traditional exports, primarily copper and cobalt, still represented about two-thirds of total exports in 2024, while non-traditional exports grew to 33.16%."
       }
     ]
+  },
+  {
+    "entityId": 1159320917,
+    "primaryArchetype": "tourism-island",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Tourism is Iceland's largest foreign-exchange-generating export industry and contributes substantially to GDP, employment and service exports. Its island geography and exposure to visitor flows support the tourism-dependent island archetype, while the 8.7% GDP share shows the economy remains diversified.",
+    "evidence": [
+      {
+        "source": "OECD, Tourism Trends and Policies 2026: Iceland",
+        "referenceYear": 2024,
+        "url": "https://www.oecd.org/en/publications/oecd-tourism-trends-and-policies-2026_3fd3cd75-en/full-report/iceland_a50f14f0.html",
+        "finding": "Tourism directly contributed 8.7% of GDP, 15.8% of employment and 45.6% of service exports in 2024; it was the largest foreign-exchange-generating export industry."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320617,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Ethiopia's export basket remains concentrated in low-value-added agricultural commodities and gold, leaving export performance exposed to prices, weather and other supply shocks. Recent increases in gold and coffee exports are noted but do not yet establish broad diversification.",
+    "evidence": [
+      {
+        "source": "International Monetary Fund, Ethiopia 2025 Article IV Consultation and ECF Review",
+        "referenceYear": 2025,
+        "url": "https://www.elibrary.imf.org/view/journals/002/2025/188/article-A001-en.xml",
+        "finding": "The IMF describes goods exports as undiversified and concentrated in agricultural products such as coffee, flowers, oilseeds, khat and pulses, plus gold; manufactured goods fell to around 4% of exports in the first nine months of FY2024/25."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321035,
+    "primaryArchetype": "advanced-industrial",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Morocco has built an export-oriented automotive production ecosystem, with vehicle exports and expanding supplier networks, while recent industrial indices show growth in manufacturing and automotive production. The evidence supports a developing industrial capability but does not imply that all manufacturing is high-tech.",
+    "evidence": [
+      {
+        "source": "World Bank, MENA Economic Update: Industrial Policy for Development",
+        "referenceYear": 2024,
+        "url": "https://documents1.worldbank.org/curated/en/099617404082621504/pdf/IDU-1298a5f7-97cf-47c2-91e0-327656d1cbfc.pdf",
+        "finding": "The World Bank reports that autos accounted for 19.4% of Morocco's total exports in 2022 and describes a growing supplier network and automotive industrial policy."
+      },
+      {
+        "source": "Morocco High Commission for Planning, Morocco Key Statistics 2025",
+        "referenceYear": 2024,
+        "url": "https://www.hcp.ma/file/246114/",
+        "finding": "The manufacturing production index rose from 116.4 in 2023 to 122.7 in 2024, and the automotive industry index increased from 141.1 to 157.6."
+      }
+    ]
   }
 ]

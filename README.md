@@ -39,6 +39,6 @@ The build step prepares the production version; `npm start` serves that build lo
 
 ## Current scope
 
-The current map contains 279 country and territory boundaries from Natural Earth 5.1.1. Its political-regime layer has source-backed 2025 values for 175 entities. Forty-four economic archetype assignments have documented rationales and 66 source findings; all remain provisional because the archetypes are analytical, and coverage is still partial. Boundaries are simplified for web display and are not legal or survey-grade borders. Country indicators remain blank until source-backed records are added.
+The current map contains 279 country and territory boundaries from Natural Earth 5.1.1. Its political-regime layer has source-backed 2025 values for 175 entities. Forty-seven economic archetype assignments have documented rationales and 70 source findings; all remain provisional because the archetypes are analytical, and coverage is still partial. Boundaries are simplified for web display and are not legal or survey-grade borders. Country indicators remain blank until source-backed records are added.
 
 See [docs/MASTER_SPEC.md](docs/MASTER_SPEC.md), [docs/TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md), and [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) for project details.
