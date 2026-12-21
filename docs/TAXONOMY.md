@@ -15,7 +15,7 @@ The ten categories and descriptions below follow the product specification. They
 | emerging-industrializing | Emerging industrializing economies | `#b2859c` |
 | advanced-services | Advanced service economies | `#69a5ae` |
 
-Economic archetypes are the atlas's analytical judgements, not labels published by the cited institutions. The initial ten examples come from the product specification and now have provisional assignments with a rationale, dated evidence and caveats in `src/data/economic-classifications.json`. They remain provisional until the owner reviews the methodology and broader country coverage. Each entity may have one primary and up to two secondary archetypes. Use no classification when evidence is insufficient.
+Economic archetypes are the atlas's analytical judgements, not labels published by the cited institutions. Twenty-two entities currently have provisional assignments with a rationale, dated evidence and caveats in `src/data/economic-classifications.json`. The review cohort includes the specification's initial examples and additional cases chosen for evidence quality; it is not a representative sample of global economies. Assignments remain provisional until the owner reviews the methodology and coverage expands. Each entity may have one primary and up to two secondary archetypes. Use no classification when evidence is insufficient.
 
 The present review uses the following evidence signals, adapted to each category rather than treated as a single scoring model:
 
@@ -30,7 +30,7 @@ The present review uses the following evidence signals, adapted to each category
 - Emerging industrializing: sustained evidence of manufacturing expansion, employment and structural change; one-year output growth alone is insufficient.
 - Advanced services: large and sophisticated high-value service activities; a high service share alone is not sufficient evidence of sophistication.
 
-Evidence can support more than one category. The primary archetype is the best-supported overall fit; secondary categories record substantial overlapping structures. The current ten records are an initial review cohort and do not imply full country coverage.
+Evidence can support more than one category. The primary archetype is the best-supported overall fit; secondary categories record substantial overlapping structures. The current 22 records are an initial review cohort and do not imply full country coverage. Source years differ, and some indicators describe public revenue, export mix, employment or broad sector shares rather than the complete economy; each profile includes the relevant caveats.
 
 ## Political regime categories
 

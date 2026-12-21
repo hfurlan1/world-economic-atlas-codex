@@ -5,7 +5,7 @@ import dynamic from "next/dynamic";
 import { ArrowDownRight, ArrowUpRight, ChevronDown, CircleHelp, Compass, Globe2, Layers3, RotateCcw, Search, X } from "lucide-react";
 import { archetypes } from "@/data/taxonomy";
 import { countryById, countryIndex } from "@/data/geography";
-import { economicClassificationByEntityId, matchesArchetypeFilter } from "@/data/economic-classifications";
+import { economicClassificationByEntityId, economicClassifications, matchesArchetypeFilter } from "@/data/economic-classifications";
 import type { GeographicEntity } from "@/data/geography";
 import type { ArchetypeId } from "@/types/atlas";
 import { politicalRegimeByEntityId, politicalRegimes, politicalRegimeSource, politicalRegimeSourceUrl, politicalRegimeYear } from "@/data/political-regime";
@@ -27,6 +27,7 @@ export default function AtlasApp() {
     return matchesArchetypeFilter(classification, active)
       && (!activeRegimes.length || Boolean(regime && activeRegimes.includes(regime)));
   }).length;
+  const classificationCoverage = `${economicClassifications.length}/${countryIndex.length}`;
   const searchResults = search.trim().length > 1 ? countryIndex.filter((country) => country.name.toLowerCase().includes(search.trim().toLowerCase())).slice(0, 6) : [];
   const selectedEntity = selected ? countryById.get(selected.id) : undefined;
 
@@ -96,7 +97,7 @@ export default function AtlasApp() {
           <div className="map-tools"><button onClick={() => setSelected(null)} title="Return to global view"><Globe2 size={15} /></button></div>
           <div className="map-attribution">BOUNDARIES: NATURAL EARTH · 1:10M · SIMPLIFIED</div>
           {selected && selectedEntity && <CountryPanel entity={selectedEntity} onClose={() => setSelected(null)} />}
-          <div className="map-footer"><span><i /> {matchingCount} {active.length || activeRegimes.length ? "MATCHING ENTITIES" : "BOUNDARIES"}</span><span>CLASSIFICATION LAYER <b>·</b> DATA COVERAGE IN PROGRESS</span><span>REFERENCE: {activeRegimes.length ? `V-DEM · ${politicalRegimeYear}` : "—"}</span></div>
+          <div className="map-footer"><span><i /> {matchingCount} {active.length || activeRegimes.length ? "MATCHING ENTITIES" : "BOUNDARIES"}</span><span>ARCHETYPES {classificationCoverage} <b>·</b> PROVISIONAL</span><span>REFERENCE: {activeRegimes.length ? `V-DEM · ${politicalRegimeYear}` : "—"}</span></div>
         </section>
       </section>
       <footer className="page-footer" id="methodology"><span>WORLD ECONOMIC ATLAS <span className="footer-sep">/</span> A PROJECT IN PROGRESS</span><span>Clearer ways to see how economies work.</span></footer>

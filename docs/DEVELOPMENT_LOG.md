@@ -41,6 +41,15 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Added category evidence criteria and caveats. India remains provisional because recent manufacturing growth coexists with evidence of slow structural transition; a single annual increase is not treated as proof of an industrializing trend.
 - Limitation: the evidence review covers only ten examples and is not full-world archetype coverage. Statistical indicator values remain unpopulated.
 
+## Milestone 5 — Expand provisional archetype coverage
+
+- Expanded the source-backed review cohort from 10 to 22 countries and territories, with 33 recorded source findings.
+- Added evidence spanning tourism dependence, hydrocarbon fiscal reliance, finance, advanced manufacturing, export-led industrialization, commodities and advanced services.
+- Kept each assignment provisional and recorded limitations such as indirect tourism estimates, export concentration and foreign value-added exposure.
+- Added a live map footer count for classified entities out of all mapped boundaries.
+- Validated that all 22 Natural Earth IDs are unique, exist in the geography index and have at least one evidence record. Production build and lint passed; the browser showed `22/279 · PROVISIONAL`, and Qatar's source-backed profile rendered without console errors.
+- Limitation: 257 boundaries still have no economic archetype assignment; classification is intentionally not inherited from a sovereign or regional group.
+
 ## Next milestone
 
-Expand the economic archetype review to more countries using comparable trade, sectoral and ownership evidence. Then implement a separately sourced economic-system dimension.
+Continue the global archetype evidence review using comparable signals and decide with the owner whether review should be structured as country cohorts. Then begin a separately sourced economic-system dimension.

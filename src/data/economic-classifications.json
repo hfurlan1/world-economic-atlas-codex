@@ -6,7 +6,14 @@
     "status": "provisional",
     "reviewedOn": "2026-12-21",
     "rationale": "The scale of state-owned enterprises and their role across commercial sectors support state capitalism as the leading analytical archetype. This is a synthesis, not an official country label.",
-    "evidence": [{"source": "OECD, Ownership and Governance of State-Owned Enterprises 2026", "referenceYear": 2024, "url": "https://www.oecd.org/en/publications/ownership-and-governance-of-state-owned-enterprises-2026_b72bf04c-en/full-report/the-global-soe-landscape_a93aa2f6.html", "finding": "The OECD dataset identifies 17,588 Chinese SOEs in 2024 and attributes 62% of global non-financial SOE assets to China."}]
+    "evidence": [
+      {
+        "source": "OECD, Ownership and Governance of State-Owned Enterprises 2026",
+        "referenceYear": 2024,
+        "url": "https://www.oecd.org/en/publications/ownership-and-governance-of-state-owned-enterprises-2026_b72bf04c-en/full-report/the-global-soe-landscape_a93aa2f6.html",
+        "finding": "The OECD dataset identifies 17,588 Chinese SOEs in 2024 and attributes 62% of global non-financial SOE assets to China."
+      }
+    ]
   },
   {
     "entityId": 1159320527,
@@ -16,20 +23,42 @@
     "reviewedOn": "2026-12-21",
     "rationale": "The constitutional framework identifies a socialist economy, public ownership of the fundamental means of production and planned economic direction. Reports of market openings in 2026 mean the label should remain under review.",
     "evidence": [
-      {"source": "Constitute Project, Constitution of Cuba (2019), Article 18", "referenceYear": 2019, "url": "https://www.constituteproject.org/constitution/Cuba_2019?lang=en", "finding": "The constitution describes a socialist economic system, public ownership of fundamental production and planned direction of the economy."},
-      {"source": "Associated Press, Cuba's economic measures aimed at opening the economy", "referenceYear": 2026, "url": "https://apnews.com/article/758f2199c867472e05e585ccc54a269f", "finding": "The report describes measures that further decentralize Cuba's state-run economy and expand private economic activity."}
+      {
+        "source": "Constitute Project, Constitution of Cuba (2019), Article 18",
+        "referenceYear": 2019,
+        "url": "https://www.constituteproject.org/constitution/Cuba_2019?lang=en",
+        "finding": "The constitution describes a socialist economic system, public ownership of fundamental production and planned direction of the economy."
+      },
+      {
+        "source": "Associated Press, Cuba's economic measures aimed at opening the economy",
+        "referenceYear": 2026,
+        "url": "https://apnews.com/article/758f2199c867472e05e585ccc54a269f",
+        "finding": "The report describes measures that further decentralize Cuba's state-run economy and expand private economic activity."
+      }
     ]
   },
   {
     "entityId": 1159321181,
     "primaryArchetype": "centralized-authoritarian",
-    "secondaryArchetypes": ["state-socialism"],
+    "secondaryArchetypes": [
+      "state-socialism"
+    ],
     "status": "provisional",
     "reviewedOn": "2026-12-21",
     "rationale": "Published sources describe a centrally planned economy with state control over production and allocation, and a restricted international economic orientation. State socialism is retained as a secondary fit because the same evidence supports both dimensions.",
     "evidence": [
-      {"source": "OECD Economic Surveys: Korea 2026", "referenceYear": 2026, "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-korea-2026_6b87f585-en/full-report/future-proofing-macroeconomic-policies_0ae08ad5-en.html", "finding": "The OECD describes North Korea as centrally planned, with state control of production, distribution and resource allocation."},
-      {"source": "National Atlas of Korea, North Korea's economic system", "referenceYear": 2022, "url": "https://nationalatlas.ngii.go.kr/pages/page_3877.php", "finding": "The atlas describes centralized planning and a historically closed production and consumption system."}
+      {
+        "source": "OECD Economic Surveys: Korea 2026",
+        "referenceYear": 2026,
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-korea-2026_6b87f585-en/full-report/future-proofing-macroeconomic-policies_0ae08ad5-en.html",
+        "finding": "The OECD describes North Korea as centrally planned, with state control of production, distribution and resource allocation."
+      },
+      {
+        "source": "National Atlas of Korea, North Korea's economic system",
+        "referenceYear": 2022,
+        "url": "https://nationalatlas.ngii.go.kr/pages/page_3877.php",
+        "finding": "The atlas describes centralized planning and a historically closed production and consumption system."
+      }
     ]
   },
   {
@@ -39,7 +68,14 @@
     "status": "provisional",
     "reviewedOn": "2026-12-21",
     "rationale": "Tourism has an unusually large direct contribution to GDP and public revenue for this island economy, supporting the tourism-dependent archetype.",
-    "evidence": [{"source": "Maldives Ministry of Tourism, Tourism Yearbook 2025", "referenceYear": 2024, "url": "https://tourism.gov.mv/dms/document/629df33203a52282d500db5cb605788b.pdf", "finding": "The yearbook reports tourism at 22.5% of GDP and over one-third of government revenue in 2024."}]
+    "evidence": [
+      {
+        "source": "Maldives Ministry of Tourism, Tourism Yearbook 2025",
+        "referenceYear": 2024,
+        "url": "https://tourism.gov.mv/dms/document/629df33203a52282d500db5cb605788b.pdf",
+        "finding": "The yearbook reports tourism at 22.5% of GDP and over one-third of government revenue in 2024."
+      }
+    ]
   },
   {
     "entityId": 1159321225,
@@ -48,7 +84,14 @@
     "status": "provisional",
     "reviewedOn": "2026-12-21",
     "rationale": "Hydrocarbon receipts remain a major source of government revenue, even as non-oil revenue and diversification have grown.",
-    "evidence": [{"source": "Saudi Ministry of Finance, Year-End Budget Performance Report FY2024", "referenceYear": 2024, "url": "https://www.mof.gov.sa/documents/328541/438613/END-Bud%2B2024%2BEng%2B290625%2BFINAL.pdf/b00f71b9-3e1b-c121-0813-e9e1d7b92118", "finding": "Oil revenue was about SAR 757 billion versus SAR 502 billion in non-oil revenue, about 60% of total revenue."}]
+    "evidence": [
+      {
+        "source": "Saudi Ministry of Finance, Year-End Budget Performance Report FY2024",
+        "referenceYear": 2024,
+        "url": "https://www.mof.gov.sa/documents/328541/438613/END-Bud%2B2024%2BEng%2B290625%2BFINAL.pdf/b00f71b9-3e1b-c121-0813-e9e1d7b92118",
+        "finding": "Oil revenue was about SAR 757 billion versus SAR 502 billion in non-oil revenue, about 60% of total revenue."
+      }
+    ]
   },
   {
     "entityId": 1159321247,
@@ -58,8 +101,18 @@
     "reviewedOn": "2026-12-21",
     "rationale": "Large cross-border banking exposures and extensive international services trade support the financial and trade hub archetype.",
     "evidence": [
-      {"source": "International Monetary Fund, Financial Interconnectedness in Asia and the Pacific", "referenceYear": 2024, "url": "https://www.elibrary.imf.org/view/journals/018/2025/114/article-A001-en.xml", "finding": "Singapore is described as an international financial centre; banking-sector assets were 512% of GDP in December 2024."},
-      {"source": "Singapore Department of Statistics, International Trade in Services 2024", "referenceYear": 2024, "url": "https://www.singstat.gov.sg/tis", "finding": "Singapore published broad international services export and import data for 2024."}
+      {
+        "source": "International Monetary Fund, Financial Interconnectedness in Asia and the Pacific",
+        "referenceYear": 2024,
+        "url": "https://www.elibrary.imf.org/view/journals/018/2025/114/article-A001-en.xml",
+        "finding": "Singapore is described as an international financial centre; banking-sector assets were 512% of GDP in December 2024."
+      },
+      {
+        "source": "Singapore Department of Statistics, International Trade in Services 2024",
+        "referenceYear": 2024,
+        "url": "https://www.singstat.gov.sg/tis",
+        "finding": "Singapore published broad international services export and import data for 2024."
+      }
     ]
   },
   {
@@ -70,8 +123,18 @@
     "reviewedOn": "2026-12-21",
     "rationale": "Manufacturing has a comparatively large value-added share and Germany's export value added is concentrated in complex manufacturing industries such as vehicles and machinery.",
     "evidence": [
-      {"source": "Destatis, Gross value added manufacturing 2025", "referenceYear": 2025, "url": "https://www.destatis.de/Europa/EN/Topic/Industry-trade-services/Industry_GVA.html", "finding": "Manufacturing generated 19.4% of German gross value added in 2025, above the EU average reported on the same page."},
-      {"source": "OECD, Trade in Value Added country notes: Germany", "referenceYear": 2024, "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/trade-in-value-added-country-notes_b71e7fb9/germany_7d874967/a3a3149f-en.pdf", "finding": "Motor vehicles and machinery were among the leading industries in domestic value added embodied in exports."}
+      {
+        "source": "Destatis, Gross value added manufacturing 2025",
+        "referenceYear": 2025,
+        "url": "https://www.destatis.de/Europa/EN/Topic/Industry-trade-services/Industry_GVA.html",
+        "finding": "Manufacturing generated 19.4% of German gross value added in 2025, above the EU average reported on the same page."
+      },
+      {
+        "source": "OECD, Trade in Value Added country notes: Germany",
+        "referenceYear": 2024,
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/trade-in-value-added-country-notes_b71e7fb9/germany_7d874967/a3a3149f-en.pdf",
+        "finding": "Motor vehicles and machinery were among the leading industries in domestic value added embodied in exports."
+      }
     ]
   },
   {
@@ -81,7 +144,14 @@
     "status": "provisional",
     "reviewedOn": "2026-12-21",
     "rationale": "Agricultural and food commodities make up a large share of exports and shape Brazil's role in international trade.",
-    "evidence": [{"source": "OECD, Agricultural Policy Monitoring and Evaluation 2026: Brazil", "referenceYear": 2024, "url": "https://www.oecd.org/en/publications/agricultural-policy-monitoring-and-evaluation-2026_2c7f3be1-en/full-report/brazil_c2dfcfbb.html", "finding": "Agro-food exports accounted for 42.9% of Brazil's total exports in 2024."}]
+    "evidence": [
+      {
+        "source": "OECD, Agricultural Policy Monitoring and Evaluation 2026: Brazil",
+        "referenceYear": 2024,
+        "url": "https://www.oecd.org/en/publications/agricultural-policy-monitoring-and-evaluation-2026_2c7f3be1-en/full-report/brazil_c2dfcfbb.html",
+        "finding": "Agro-food exports accounted for 42.9% of Brazil's total exports in 2024."
+      }
+    ]
   },
   {
     "entityId": 1159320847,
@@ -91,8 +161,18 @@
     "reviewedOn": "2026-12-21",
     "rationale": "Recent registered-manufacturing output and employment growth supports an industrializing signal. The manufacturing share of GVA has not changed significantly and the World Bank describes broader structural transformation as slow, so this remains a tentative assignment.",
     "evidence": [
-      {"source": "India Ministry of Statistics and Programme Implementation, Annual Survey of Industries 2024-25", "referenceYear": 2025, "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2316981&lang=1&reg=48", "finding": "Registered manufacturing industrial output grew 7.81% and employment grew 7.19% in FY2024-25."},
-      {"source": "World Bank, India Country Economic Memorandum 2024", "referenceYear": 2023, "url": "https://documents1.worldbank.org/curated/en/099022725232041885/pdf/P175027-38446b18-85d1-45c2-8628-9662d283ed24.pdf", "finding": "The report says India's movement of workers from agriculture into manufacturing and higher-productivity activities has been relatively slow."}
+      {
+        "source": "India Ministry of Statistics and Programme Implementation, Annual Survey of Industries 2024-25",
+        "referenceYear": 2025,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2316981&lang=1&reg=48",
+        "finding": "Registered manufacturing industrial output grew 7.81% and employment grew 7.19% in FY2024-25."
+      },
+      {
+        "source": "World Bank, India Country Economic Memorandum 2024",
+        "referenceYear": 2023,
+        "url": "https://documents1.worldbank.org/curated/en/099022725232041885/pdf/P175027-38446b18-85d1-45c2-8628-9662d283ed24.pdf",
+        "finding": "The report says India's movement of workers from agriculture into manufacturing and higher-productivity activities has been relatively slow."
+      }
     ]
   },
   {
@@ -102,6 +182,241 @@
     "status": "provisional",
     "reviewedOn": "2026-12-21",
     "rationale": "Services account for more than 70% of gross value added, supporting the advanced-services archetype; the label is still an analytical judgement about service sophistication.",
-    "evidence": [{"source": "Swiss State Secretariat for Economic Affairs, Trade in Services Policy", "referenceYear": null, "url": "https://www.seco.admin.ch/en/trade-in-services-policy", "finding": "SECO describes services as a central driver of the Swiss economy and reports more than 70% of gross value added."}]
+    "evidence": [
+      {
+        "source": "Swiss State Secretariat for Economic Affairs, Trade in Services Policy",
+        "referenceYear": null,
+        "url": "https://www.seco.admin.ch/en/trade-in-services-policy",
+        "finding": "SECO describes services as a central driver of the Swiss economy and reports more than 70% of gross value added."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321291,
+    "primaryArchetype": "tourism-island",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Tourism is reported as a dominant source of output and employment in this small island economy. The headline GDP contribution includes indirect effects and is based on 2022 estimates, so it should not be read as a direct national-accounts share.",
+    "evidence": [
+      {
+        "source": "Seychelles Sustainable Tourism Policy Framework 2024–2034",
+        "referenceYear": 2022,
+        "url": "https://tourism.gov.sc/wp-content/uploads/2025/08/Seychelles-Sustainable-Policy-Framework-2024-2034.pdf",
+        "finding": "The government framework reports tourism at approximately 58.8% of GDP including direct and indirect effects, and 27.9% of employment in tourism-related industries."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321197,
+    "primaryArchetype": "resource-rentier",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Hydrocarbon receipts dominate central-government revenue, while diversification remains an explicit policy objective. This is a fiscal-structure classification, not a claim that all economic activity is hydrocarbon-based.",
+    "evidence": [
+      {
+        "source": "IMF, Qatar: 2024 Article IV Consultation",
+        "referenceYear": 2024,
+        "url": "https://www.elibrary.imf.org/abstract/journals/002/2025/047/article-A001-en.xml",
+        "finding": "The IMF table reports QAR 175.4 billion in hydrocarbon revenue, or 82.2% of total revenue, for 2024."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321009,
+    "primaryArchetype": "resource-rentier",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Oil remains a central source of public revenue, although investment income and fiscal diversification complicate a simple oil-dependence label. The classification describes the public-revenue structure rather than the whole economy.",
+    "evidence": [
+      {
+        "source": "IMF, Kuwait: 2024 Article IV Consultation",
+        "referenceYear": 2024,
+        "url": "https://www.elibrary.imf.org/downloadpdf/view/journals/002/2024/328/002.2024.issue-328-en.pdf",
+      "finding": "The IMF government-finance table reports oil as Kuwait’s largest single budget revenue item in FY2023/24 and FY2024/25, while investment income is separately material."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320473,
+    "primaryArchetype": "financial-trade-hub",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Hong Kong combines a large international financial sector with an established role in trade finance and cross-border capital services. It is represented as a separate Natural Earth entity while its sovereign association remains China.",
+    "evidence": [
+      {
+        "source": "Hong Kong Census and Statistics Department, Monthly Digest of Statistics, December 2025",
+        "referenceYear": 2024,
+        "url": "https://www.censtatd.gov.hk/en/data/stat_report/product/B1010002/att/B10100022025MM12B0100.pdf",
+        "finding": "The department identifies Hong Kong as an international financial centre; financial services generated 26.2% of GDP in 2024, and the territory ranked third in the Global Financial Centres Index in September 2024."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321031,
+    "primaryArchetype": "financial-trade-hub",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Cross-border investment-fund administration and financial services are unusually large relative to domestic GDP, supporting a financial-hub archetype. Assets under management are not domestic production, so the evidence is interpreted as evidence of international intermediation rather than GDP contribution.",
+    "evidence": [
+      {
+        "source": "IMF, Luxembourg Financial Sector Assessment Program: Financial System Stability Assessment",
+        "referenceYear": 2023,
+        "url": "https://www.elibrary.imf.org/view/journals/002/2024/157/article-A001-en.xml",
+        "finding": "The IMF reports Luxembourg-domiciled investment-fund assets under management at roughly 77 times GDP, describes the sector as a key contributor, and notes cross-border investors as a driver."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320937,
+    "primaryArchetype": "advanced-industrial",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Manufacturing has a large role in output and employment, productivity exceeds the economy-wide average, and the OECD documents strong technological and R&D capabilities. The label summarizes these structural signals rather than a single ranking.",
+    "evidence": [
+      {
+        "source": "OECD, Fit-for-Future Manufacturing SMEs: Country Profiles — Japan",
+        "referenceYear": 2022,
+        "url": "https://www.oecd.org/en/publications/fit-for-future-manufacturing-smes_19e33bb9-en/full-report/country-profiles_59454c52.html",
+        "finding": "Manufacturing accounted for 19.4% of GDP and 15.5% of employment; manufacturing labour productivity was 24.7% above the all-sector average in 2022."
+      },
+      {
+        "source": "OECD Economic Surveys: Japan 2026",
+        "referenceYear": 2023,
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-japan-2026_54cc833d-en/full-report/reigniting-productivity-growth_67b7a182.html",
+        "finding": "The OECD describes strong technological capacity and reports that about 86% of business R&D expenditure is undertaken by manufacturing firms."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320985,
+    "primaryArchetype": "advanced-industrial",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Industry and manufacturing exports are substantial, with machinery and electronics prominent in the export basket. The evidence supports an advanced-industrial interpretation, while the broader economy remains service-majority.",
+    "evidence": [
+      {
+        "source": "OECD Economic Surveys: Korea 2026, Basic Statistics of Korea 2024",
+        "referenceYear": 2024,
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-korea-2026_6b87f585-en/full-report/basic-statistics-of-korea-2024_6dd3c2ca.html",
+        "finding": "Industry including construction accounted for 36.5% of value added, while machinery and electronics represented 42.9% of merchandise exports."
+      },
+      {
+        "source": "OECD Economic Surveys: Korea 2024",
+        "referenceYear": 2019,
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-korea-2024_c243e16a-en/full-report/red-light-green-light-reforms-to-boost-productivity_1e59e1af.html",
+        "finding": "The OECD describes Korea’s high share of value added and employment in ICT manufacturing and substantial patent activity in fast-growing ICT fields."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321417,
+    "primaryArchetype": "emerging-industrializing",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Export-oriented manufacturing has expanded rapidly and now dominates goods exports, including electronics. A large foreign-input share and limited domestic value added are important caveats to the depth of industrial upgrading.",
+    "evidence": [
+      {
+        "source": "OECD, FDI Qualities Review of Viet Nam",
+        "referenceYear": 2023,
+        "url": "https://www.oecd.org/en/publications/fdi-qualities-review-of-viet-nam_a3c78dac-en/full-report/boosting-fdi-contribution-to-productivity-and-innovation_d4345f28.html",
+        "finding": "Manufactured goods accounted for 92.5% of exports in 2023; electrical machinery and equipment alone accounted for 37.6% of goods exports. The OECD notes that foreign value added remains high and domestic supplier linkages are limited."
+      },
+      {
+        "source": "OECD Economic Surveys: Viet Nam 2025",
+        "referenceYear": 2024,
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/oecd-economic-surveys-viet-nam-2025_f2511b78/fb37254b-en.pdf",
+        "finding": "Electronics, machinery, vehicles and related products accounted for almost half of exports in 2024, while the OECD notes that foreign inputs represent about half of export value added."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320407,
+    "primaryArchetype": "emerging-industrializing",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Export-oriented manufacturing has been a major driver of structural change, but it is highly concentrated and has not generated broad-based job growth. This is a cautious, provisional fit that should be revisited against newer employment and productivity evidence.",
+    "evidence": [
+      {
+        "source": "World Bank, Bangladesh Development Update, October 2024",
+        "referenceYear": 2024,
+        "url": "https://www.worldbank.org/en/news/press-release/2024/10/15/bold-and-timely-reforms-will-help-bangladesh-create-quality-jobs-and-achieve-inclusive-growth-world-bank",
+        "finding": "The World Bank describes garments as a large manufacturing industry but says job creation in the sector stagnated and youth job opportunities remain limited."
+      },
+      {
+        "source": "World Bank, Diversifying Exports for Better Jobs in Bangladesh",
+        "referenceYear": 2026,
+        "url": "https://www.worldbank.org/en/results/2026/02/26/diversifying-exports-for-better-jobs-in-bangladesh",
+        "finding": "Ready-made garments account for 82% of exports, showing export-oriented manufacturing strength alongside high concentration and a stated need to diversify."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320355,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Mineral and energy commodities dominate the top export positions, led by iron ore, coal and natural gas. Agricultural exports also contribute, but the strongest evidence for this assignment is the resource-heavy goods-export mix.",
+    "evidence": [
+      {
+        "source": "Australian Department of Foreign Affairs and Trade, Australia’s Trade Factsheet: Goods and Services",
+        "referenceYear": 2025,
+        "url": "https://www.dfat.gov.au/sites/default/files/australias-goods-services-exports-import.pdf",
+        "finding": "Iron ore and concentrates, coal, and natural gas were the three largest exports in 2025, together representing 36.7% of total goods and services exports."
+      },
+      {
+        "source": "Australian Department of Foreign Affairs and Trade, Agricultural Trade",
+        "referenceYear": 2025,
+        "url": "https://www.dfat.gov.au/trade/organisations/wto/agricultural-trade",
+        "finding": "Agricultural exports were valued at A$75.8 billion in 2024–25, approximately 12% of goods and services exports."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320493,
+    "primaryArchetype": "commodity-agro-export",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Mineral exports, particularly copper, account for a majority share of the export basket; lithium is also globally significant but more price-volatile. The primary fit is resource exports, with the 2024 lithium downturn a clear caveat.",
+    "evidence": [
+      {
+        "source": "Chile SUBREI, Chilean Lithium Exports 2024",
+        "referenceYear": 2024,
+        "url": "https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/otros-documentos/informe_litio_2024.pdf",
+        "finding": "Mining exports, mainly copper, reached US$54.9 billion and represented 55% of Chile’s exports in 2024; lithium exports fell sharply in value as prices declined."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321101,
+    "primaryArchetype": "advanced-services",
+    "secondaryArchetypes": [],
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "The Netherlands has a large service economy with sizeable, varied cross-border business-service activity, including ICT, consultancy, finance and transport. Its simultaneous strength in manufacturing and trade means this is a strong fit, not an exclusive description.",
+    "evidence": [
+      {
+        "source": "Statistics Netherlands (CBS), Dutch Trade in Facts and Figures 2025 — International Trade in Services",
+        "referenceYear": 2024,
+        "url": "https://longreads.cbs.nl/dutch-trade-in-facts-and-figures-2025/international-trade-in-services/",
+        "finding": "The Netherlands exported €306.6 billion in services in 2024; business services were the largest category and included R&D, legal, accounting and technical consultancy."
+      },
+      {
+        "source": "Statistics Netherlands (CBS), Services sector accounts for over three-quarters of Dutch economy",
+        "referenceYear": 2023,
+        "url": "https://www.cbs.nl/en-gb/news/2024/48/services-sector-accounts-for-over-three-quarters-of-dutch-economy",
+        "finding": "Services accounted for 77% of economic output in 2023 and four-fifths of hours worked."
+      }
+    ]
   }
 ]
