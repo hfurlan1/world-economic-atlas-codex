@@ -1,0 +1,100 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import dynamic from "next/dynamic";
+import { ArrowDownRight, ArrowUpRight, ChevronDown, CircleHelp, Compass, Globe2, Layers3, RotateCcw, Search, X } from "lucide-react";
+import { archetypes, exampleClassifications } from "@/data/taxonomy";
+import { countryIndex } from "@/data/geography";
+import type { ArchetypeId } from "@/types/atlas";
+
+const WorldMap = dynamic(() => import("@/components/world-map"), {
+  ssr: false,
+  loading: () => <div className="map-loading">Preparing the atlas…</div>,
+});
+
+export default function AtlasApp() {
+  const [selected, setSelected] = useState<{ id: string; name: string } | null>(null);
+  const [active, setActive] = useState<ArchetypeId[]>([]);
+  const [search, setSearch] = useState("");
+  const ids = useMemo(() => Object.keys(exampleClassifications), []);
+  const matchingCount = active.length ? ids.filter((id) => active.includes(exampleClassifications[id])).length : countryIndex.length;
+  const searchResults = search.trim().length > 1 ? countryIndex.filter((country) => country.name.toLowerCase().includes(search.trim().toLowerCase())).slice(0, 6) : [];
+
+  function toggle(id: ArchetypeId) {
+    setActive((current) => current.includes(id) ? current.filter((item) => item !== id) : [...current, id]);
+  }
+
+  return (
+    <main className="atlas-shell">
+      <header className="topbar">
+        <a className="brand" href="#" aria-label="World Economic Atlas home">
+          <span className="brand-mark"><Globe2 size={19} strokeWidth={1.5} /></span>
+          <span className="brand-name">WORLD <i>ECONOMIC</i> ATLAS</span>
+        </a>
+        <nav className="topnav" aria-label="Main navigation">
+          <a className="nav-active" href="#map">Atlas <span /></a>
+          <a href="#methodology">Methodology</a>
+          <button className="nav-muted" title="Country comparison is planned for a future milestone">Compare <span className="soon">SOON</span></button>
+        </nav>
+        <div className="header-right"><span className="status-dot" /> <span>GLOBAL OVERVIEW</span><button className="help-button" aria-label="About this atlas"><CircleHelp size={16} /></button></div>
+      </header>
+
+      <section className="atlas-layout" id="map">
+        <aside className="sidebar">
+          <div className="side-heading"><div><span className="eyebrow">EXPLORE THE WORLD</span><h1>Economic<br /><em>landscapes.</em></h1></div><Compass size={22} strokeWidth={1.3} /></div>
+          <p className="intro-copy">A living atlas of the systems, structures and forces shaping national economies.</p>
+
+          <div className="search-wrap"><div className="search-box"><Search size={15} /><input aria-label="Search countries" placeholder="Find a country or territory" value={search} onChange={(event) => setSearch(event.target.value)} /><kbd>⌘ K</kbd></div>{searchResults.length > 0 && <div className="search-results">{searchResults.map((country) => <button key={country.id} onClick={() => { setSelected(country); setSearch(""); }}>{country.name}<span>↗</span></button>)}</div>}{search.length > 1 && searchResults.length === 0 && <div className="search-results"><span>No matching boundary in this map dataset.</span></div>}</div>
+
+          <div className="filter-section">
+            <div className="section-label"><span>MAP LAYER</span><span className="layer-active"><Layers3 size={12} /> ARCHETYPES</span></div>
+            <button className="layer-picker"><span>Economic archetypes</span><ChevronDown size={14} /></button>
+            <div className="archetype-list">
+              {(Object.entries(archetypes) as [ArchetypeId, (typeof archetypes)[ArchetypeId]][]).map(([id, item], index) => (
+                <button className={`archetype-row ${active.includes(id) ? "is-active" : ""}`} key={id} onClick={() => toggle(id)} aria-pressed={active.includes(id)}>
+                  <span className="category-number">{String(index + 1).padStart(2, "0")}</span><span className="category-swatch" style={{ "--swatch": item.color } as React.CSSProperties} /><span className="category-name">{item.name}</span><span className="category-check">{active.includes(id) ? "✓" : ""}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="filter-section secondary-filters">
+            <div className="section-label"><span>OTHER DIMENSIONS</span><span className="coming-label">IN DEVELOPMENT</span></div>
+            {["Political system", "Economic system", "Productive structure"].map((label) => <button className="dimension-row" key={label} disabled><span>{label}</span><ChevronDown size={14} /></button>)}
+          </div>
+          <button className="reset-button" onClick={() => { setActive([]); setSearch(""); setSelected(null); }}><RotateCcw size={13} /> Reset view and filters</button>
+          <div className="sidebar-foot"><span className="tiny-globe">◎</span><span>Classification is analytical.<br />Explore the <a href="#methodology">methodology ↗</a></span></div>
+        </aside>
+
+        <section className="map-stage" aria-label="World map and geographic exploration">
+          <WorldMap selectedId={selected?.id ?? null} activeArchetypes={active} onSelect={(id, name) => setSelected({ id, name })} />
+          <div className="map-topline"><span><span className="tiny-rule" /> WORLD / ECONOMIC SYSTEMS</span><span>MAP 01 <b>—</b> 10 ARCHETYPES</span></div>
+          <div className="map-caption"><span className="caption-index">01</span><span><b>One world, many economies.</b><small>Patterns emerge when we look across borders.</small></span></div>
+          <div className="map-tools"><button onClick={() => setSelected(null)} title="Return to global view"><Globe2 size={15} /></button></div>
+          <div className="map-attribution">BOUNDARIES: NATURAL EARTH · 1:110M · GENERALIZED</div>
+          {selected && <CountryPanel id={selected.id} name={selected.name} onClose={() => setSelected(null)} />}
+          <div className="map-footer"><span><i /> {matchingCount} {active.length ? "EXAMPLE MATCHES" : "BOUNDARIES"}</span><span>CLASSIFICATION LAYER <b>·</b> DATA COVERAGE IN PROGRESS</span><span>REFERENCE: —</span></div>
+        </section>
+      </section>
+      <footer className="page-footer" id="methodology"><span>WORLD ECONOMIC ATLAS <span className="footer-sep">/</span> A PROJECT IN PROGRESS</span><span>Clearer ways to see how economies work.</span></footer>
+    </main>
+  );
+}
+
+function CountryPanel({ id, name, onClose }: { id: string; name: string; onClose: () => void }) {
+  const archetypeId = exampleClassifications[id];
+  const archetype = archetypeId ? archetypes[archetypeId] : null;
+  return (
+    <aside className="country-panel" aria-label={`${name} profile`}>
+      <div className="panel-top"><span>COUNTRY PROFILE <b>·</b> {id}</span><button onClick={onClose} aria-label="Close profile"><X size={16} /></button></div>
+      <div className="profile-title"><span className="profile-kicker">GEOGRAPHIC PROFILE</span><h2>{name}</h2><p>{archetype ? "Sovereign state" : "Geographic entity"} <span>·</span> World atlas boundary</p></div>
+      <div className="profile-classification"><span className="section-label">PRIMARY ECONOMIC ARCHETYPE</span>{archetype ? <div className="profile-archetype"><i style={{ background: archetype.color }} />{archetype.name}<span className="provisional-tag">EXAMPLE</span></div> : <div className="unclassified"><span /> Classification pending source review</div>}</div>
+      {archetype && <p className="profile-summary">{archetype.description}</p>}
+      <div className="profile-rule" />
+      <div className="section-label indicator-label">KEY INDICATORS <span>AWAITING VERIFIED DATA</span></div>
+      <div className="indicator-grid">{[["Population", "—", "no source"], ["Nominal GDP", "—", "no source"], ["GDP per capita", "—", "no source"], ["Human development", "—", "no source"]].map(([label, value, note]) => <div className="indicator" key={label}><span>{label}</span><b>{value}</b><small>{note}</small></div>)}</div>
+      <div className="panel-note"><span>i</span><p>Figures will appear with their source and reference year. No values are shown until they can be verified.</p></div>
+      <div className="panel-actions"><button disabled>EXPAND PROFILE <ArrowUpRight size={13} /></button><button disabled>COMPARE <ArrowDownRight size={13} /></button></div>
+    </aside>
+  );
+}
