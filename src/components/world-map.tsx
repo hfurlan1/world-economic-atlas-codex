@@ -11,6 +11,8 @@ import { economicClassificationByEntityId, matchesArchetypeFilter } from "@/data
 import type { ArchetypeId } from "@/types/atlas";
 import { politicalRegimeByEntityId, politicalRegimes } from "@/data/political-regime";
 import type { PoliticalRegimeId } from "@/data/political-regime";
+import { economicSystemByEntityId, economicSystems, matchesEconomicSystemFilter } from "@/data/economic-systems";
+import type { EconomicSystemId } from "@/data/economic-systems";
 
 setWorkerUrl(new URL("maplibre-gl/dist/maplibre-gl-worker.mjs", import.meta.url).toString());
 
@@ -18,7 +20,7 @@ type AtlasFeature = { id?: string | number; type: "Feature"; properties: GeoJson
 type AtlasTopology = { objects: Record<string, unknown> };
 type AtlasCollection = FeatureCollection & { features: AtlasFeature[] };
 
-export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, onSelect }: { selectedId: string | null; activeArchetypes: ArchetypeId[]; activeRegimes: PoliticalRegimeId[]; onSelect: (id: string, name: string) => void }) {
+export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, activeSystems, activeLayer, onSelect }: { selectedId: string | null; activeArchetypes: ArchetypeId[]; activeRegimes: PoliticalRegimeId[]; activeSystems: EconomicSystemId[]; activeLayer: "archetypes" | "regimes" | "systems"; onSelect: (id: string, name: string) => void }) {
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
@@ -59,6 +61,7 @@ export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, 
               ...item.properties,
               politicalRegime: politicalRegimeByEntityId.get(neId) ?? null,
               primaryArchetype: economicClassificationByEntityId.get(neId)?.primaryArchetype ?? null,
+              economicSystem: economicSystemByEntityId.get(neId)?.system ?? null,
             },
           };
         });
@@ -71,12 +74,23 @@ export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, 
           source: "countries",
           paint: {
             "fill-color": ["case",
-              ["boolean", ["feature-state", "political-regime-layer"], false],
+              ["==", ["feature-state", "classification-layer"], "regimes"],
               ["match", ["get", "politicalRegime"],
                 "closed-autocracy", politicalRegimes["closed-autocracy"].color,
                 "electoral-autocracy", politicalRegimes["electoral-autocracy"].color,
                 "electoral-democracy", politicalRegimes["electoral-democracy"].color,
                 "liberal-democracy", politicalRegimes["liberal-democracy"].color,
+                "#25343a"],
+              ["==", ["feature-state", "classification-layer"], "systems"],
+              ["match", ["get", "economicSystem"],
+                "liberal-market-capitalism", economicSystems["liberal-market-capitalism"].color,
+                "mixed-market-economy", economicSystems["mixed-market-economy"].color,
+                "state-capitalism", economicSystems["state-capitalism"].color,
+                "social-market-economy", economicSystems["social-market-economy"].color,
+                "state-socialism", economicSystems["state-socialism"].color,
+                "market-socialism", economicSystems["market-socialism"].color,
+                "rentier-state-economy", economicSystems["rentier-state-economy"].color,
+                "other-hybrid", economicSystems["other-hybrid"].color,
                 "#25343a"],
               ["match", ["get", "primaryArchetype"],
                 "state-capitalism", archetypes["state-capitalism"].color,
@@ -148,12 +162,14 @@ export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, 
       if (item.id !== undefined) {
         const classification = economicClassificationByEntityId.get(Number(item.id));
         const regime = item.properties?.politicalRegime as PoliticalRegimeId | null;
+        const system = economicSystemByEntityId.get(Number(item.id));
         const matches = matchesArchetypeFilter(classification, activeArchetypes)
-          && (!activeRegimes.length || Boolean(regime && activeRegimes.includes(regime)));
-        instance.setFeatureState({ source: "countries", id: item.id }, { "matches-filter": matches, "political-regime-layer": activeRegimes.length > 0 });
+          && (!activeRegimes.length || Boolean(regime && activeRegimes.includes(regime)))
+          && matchesEconomicSystemFilter(system, activeSystems);
+        instance.setFeatureState({ source: "countries", id: item.id }, { "matches-filter": matches, "classification-layer": activeLayer });
       }
     }
-  }, [activeArchetypes, activeRegimes, countries]);
+  }, [activeArchetypes, activeRegimes, activeSystems, activeLayer, countries]);
 
   return <div className="map-shell"><div className="map-canvas" ref={container} aria-label="Interactive world map" />{loadError && <div className="map-data-error">The world boundary file could not be loaded.</div>}</div>;
 }

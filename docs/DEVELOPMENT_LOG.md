@@ -84,6 +84,13 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Kept the Iceland label provisional because tourism is influential but contributes under one-tenth of GDP; the profile also records its much larger employment and service-export role.
 - Coverage now stands at 47 of 279 entities with 70 source findings.
 
+## Milestone 11 — Add an independent economic-system layer
+
+- Added a separate economic-system dataset, taxonomy and evidence cards for Brazil, China, Cuba, Germany, Vietnam and Qatar. This dimension does not inherit an archetype or political-regime value.
+- Implemented an eight-category map color layer with its own filters. Archetype, political-regime and economic-system filters stay active together, and map colors can be switched independently.
+- Added system status, rationale and source links to country profiles. Current coverage is 6 of 279 entities with 8 source findings; unsupported systems remain neutral.
+- Production build and lint passed. Manual browser review verified layer switching, combined filters and Qatar's sourced system profile.
+
 ## Next milestone
 
-Continue balancing evidence-backed profiles across regions and archetypes; then implement the separately filterable economic-system dimension with clear sourcing and review.
+Add an evidence-backed productive-structure dimension with independent multi-select filters and map view, while keeping all three classification dimensions separate.

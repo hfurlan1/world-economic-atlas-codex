@@ -1,0 +1,104 @@
+[
+  {
+    "entityId": 1159320471,
+    "system": "state-capitalism",
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "State ownership and control remain important across major commercial and network sectors, alongside extensive private and foreign business activity. State capitalism is used as an analytical summary of that mixed ownership structure, not as an official label.",
+    "evidence": [
+      {
+        "source": "OECD, Economic Surveys: China 2022",
+        "referenceYear": 2019,
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-china-2022_b0e499cf-en/full-report/component-5.html",
+        "finding": "The OECD reports that state ownership remains dominant in most network industries and that state-owned firms also operate in commercial sectors, alongside private and foreign firms."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320527,
+    "system": "state-socialism",
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Cuba's constitution defines a socialist economic system, public ownership of fundamental production and planned economic direction, while also acknowledging a role for regulated markets.",
+    "evidence": [
+      {
+        "source": "Constitution of Cuba (2019), Articles 18–19",
+        "referenceYear": 2019,
+        "url": "https://www.constituteproject.org/constitution/Cuba_2019?lang=en",
+        "finding": "The constitution names a socialist economic system, public ownership as the principal form, and socialist planning as central to economic direction."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320539,
+    "system": "social-market-economy",
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Germany's federal government explicitly describes its economic system as a social market economy, combining competition and market coordination with social policy and a state framework.",
+    "evidence": [
+      {
+        "source": "German Federal Government, Germany as a centre of business",
+        "referenceYear": null,
+        "url": "https://www.bundesregierung.de/breg-en/federal-government/germany-as-a-centre-of-business-472678",
+        "finding": "The government identifies the social market economy as the organizing principle and describes market forces operating within social-policy and competition rules."
+      }
+    ]
+  },
+  {
+    "entityId": 1159320441,
+    "system": "mixed-market-economy",
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Brazil's constitutional economic order protects private property, free enterprise and competition while assigning the state regulatory, incentive and planning roles. Mixed market economy summarizes this legal combination; it is not an official classification.",
+    "evidence": [
+      {
+        "source": "Constitution of Brazil, Articles 170 and 174",
+        "referenceYear": 1988,
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+        "finding": "Article 170 establishes free enterprise, private property and competition; Article 174 identifies the state as regulator and planner of economic activity."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321417,
+    "system": "market-socialism",
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Vietnam's official constitutional description combines market mechanisms and multiple ownership forms with state management and a socialist orientation. Market socialism is used as the closest category in the product taxonomy, with the official wording preserved in the evidence.",
+    "evidence": [
+      {
+        "source": "Viet Nam Government Portal, Constitution 1992 (as amended)",
+        "referenceYear": 2013,
+        "url": "https://vietnam.gov.vn/constitution-1992-68962",
+        "finding": "The constitution describes a multi-component economy operating through market mechanisms under state management and a socialist orientation, with state, collective and private ownership forms."
+      },
+      {
+        "source": "OECD, Economic Surveys: Viet Nam 2023",
+        "referenceYear": 2023,
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/04/oecd-economic-surveys-viet-nam-2023_8d886a88/8f2a6ecb-en.pdf",
+        "finding": "The OECD describes Vietnam as a socialist-oriented market economy in which state management coexists with commercial activity by individuals and organizations."
+      }
+    ]
+  },
+  {
+    "entityId": 1159321197,
+    "system": "rentier-state-economy",
+    "status": "provisional",
+    "reviewedOn": "2026-12-21",
+    "rationale": "Hydrocarbon receipts supply a very large share of public revenue, even as non-hydrocarbon sectors have expanded. Rentier state economy describes the revenue relationship and does not imply that all domestic output is hydrocarbon-based.",
+    "evidence": [
+      {
+        "source": "U.S. Energy Information Administration, Qatar Country Analysis",
+        "referenceYear": 2023,
+        "url": "https://www.eia.gov/international/content/analysis/countries_long/qatar/",
+        "finding": "The EIA reports, citing the IMF, that hydrocarbon earnings accounted for 83% of Qatar's total government revenues in 2023."
+      },
+      {
+        "source": "International Monetary Fund, Qatar 2024 Article IV Consultation",
+        "referenceYear": 2024,
+        "url": "https://www.elibrary.imf.org/view/journals/002/2025/047/article-A001-en.xml",
+        "finding": "The IMF notes that non-hydrocarbon output reached about two-thirds of total output, while fiscal balances remained sensitive to hydrocarbon revenues."
+      }
+    ]
+  }
+]

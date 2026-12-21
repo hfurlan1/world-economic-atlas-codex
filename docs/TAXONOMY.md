@@ -15,7 +15,7 @@ The ten categories and descriptions below follow the product specification. They
 | emerging-industrializing | Emerging industrializing economies | `#b2859c` |
 | advanced-services | Advanced service economies | `#69a5ae` |
 
-Economic archetypes are the atlas's analytical judgements, not labels published by the cited institutions. Forty entities currently have provisional assignments with a rationale, dated evidence and caveats in `src/data/economic-classifications.json`. The review cohort includes the specification's initial examples and additional cases chosen for evidence quality; it is not a representative sample of global economies. Assignments remain provisional until the owner reviews the methodology and coverage expands. Each entity may have one primary and up to two secondary archetypes. Use no classification when evidence is insufficient.
+Economic archetypes are the atlas's analytical judgements, not labels published by the cited institutions. Forty-seven entities currently have provisional assignments with a rationale, dated evidence and caveats in `src/data/economic-classifications.json`. The review cohort includes the specification's initial examples and additional cases chosen for evidence quality; it is not a representative sample of global economies. Assignments remain provisional until the owner reviews the methodology and coverage expands. Each entity may have one primary and up to two secondary archetypes. Use no classification when evidence is insufficient.
 
 The present review uses the following evidence signals, adapted to each category rather than treated as a single scoring model:
 
@@ -35,3 +35,7 @@ Evidence can support more than one category. The primary archetype is the best-s
 ## Political regime categories
 
 The initial political map filter uses the four source labels from the 2025 Regimes of the World classification: closed autocracy, electoral autocracy, electoral democracy and liberal democracy. These remain separate from the product's broader political-regime and institutional-structure fields. See [DATA_SOURCES.md](DATA_SOURCES.md) for provenance, license and the exact year. A missing source value stays unclassified.
+
+## Economic system categories
+
+Economic systems are a separate dimension from economic archetypes and political regimes. The first six provisional profiles are in `src/data/economic-systems.json`; the map layer and its filters use eight product categories: liberal market capitalism, mixed market economy, state capitalism, social market economy, state socialism, market socialism, rentier state economy and other documented hybrid arrangements. Unassigned entities stay neutral. These labels summarize the economic order and ownership/coordination rules using constitutional, government and institutional evidence; the source wording is retained where a product label is an analytical fit rather than the entity's official term.

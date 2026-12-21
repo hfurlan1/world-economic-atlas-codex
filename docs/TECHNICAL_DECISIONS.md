@@ -26,6 +26,14 @@
 
 **Tradeoff:** A 47-entity evidence cohort improves explainability but leaves most of the map without an economic archetype. The map reports this coverage directly. Unclassified entities remain neutral instead of inheriting a category from a broad country grouping.
 
+## Independent economic-system layer
+
+**Decision:** Store economic-system profiles separately from economic archetypes and V-Dem regimes, with their own taxonomy, evidence and coverage. Use the same MapLibre boundary layer and switch its fill-color expression according to the selected map layer.
+
+**Why:** The specification treats archetype, regime and economic system as independent dimensions. A single shared boundary source avoids duplicate geometry while independent datasets prevent one classification from being inferred from another.
+
+**Tradeoff:** The six initial system profiles provide partial coverage. Unclassified entities use the neutral map color; the UI shows coverage and keeps filter selections combinable across dimensions.
+
 ## Initial map interaction
 
 The map uses an in-app MapLibre style with a dark background and local GeoJSON features converted from TopoJSON. No paid basemap or API key is required for this initial view. Selected entities open a side panel while the map remains visible.
