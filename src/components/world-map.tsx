@@ -8,6 +8,8 @@ import { feature } from "topojson-client";
 import type { FeatureCollection, Geometry, GeoJsonProperties } from "geojson";
 import { archetypes, exampleClassifications } from "@/data/taxonomy";
 import type { ArchetypeId } from "@/types/atlas";
+import { politicalRegimeByEntityId, politicalRegimes } from "@/data/political-regime";
+import type { PoliticalRegimeId } from "@/data/political-regime";
 
 setWorkerUrl(new URL("maplibre-gl/dist/maplibre-gl-worker.mjs", import.meta.url).toString());
 
@@ -15,7 +17,7 @@ type AtlasFeature = { id?: string | number; type: "Feature"; properties: GeoJson
 type AtlasTopology = { objects: Record<string, unknown> };
 type AtlasCollection = FeatureCollection & { features: AtlasFeature[] };
 
-export default function WorldMap({ selectedId, activeArchetypes, onSelect }: { selectedId: string | null; activeArchetypes: ArchetypeId[]; onSelect: (id: string, name: string) => void }) {
+export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, onSelect }: { selectedId: string | null; activeArchetypes: ArchetypeId[]; activeRegimes: PoliticalRegimeId[]; onSelect: (id: string, name: string) => void }) {
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
@@ -47,10 +49,14 @@ export default function WorldMap({ selectedId, activeArchetypes, onSelect }: { s
         const object = Object.values(topology.objects)[0];
         if (!object) throw new Error("Boundary file contains no polygon layer.");
         const collection = feature(topology as never, object as never) as unknown as AtlasCollection;
-        const identifiedFeatures = collection.features.map((item) => ({
-          ...item,
-          id: Number(item.properties?.neId),
-        }));
+        const identifiedFeatures = collection.features.map((item) => {
+          const neId = Number(item.properties?.neId);
+          return {
+            ...item,
+            id: neId,
+            properties: { ...item.properties, politicalRegime: politicalRegimeByEntityId.get(neId) ?? null },
+          };
+        });
         const sourceData = { ...collection, features: identifiedFeatures };
 
         instance.addSource("countries", { type: "geojson", data: sourceData });
@@ -59,18 +65,26 @@ export default function WorldMap({ selectedId, activeArchetypes, onSelect }: { s
           type: "fill",
           source: "countries",
           paint: {
-            "fill-color": ["match", ["to-string", ["get", "m49"]],
-              "156", archetypes["state-capitalism"].color,
-              "192", archetypes["state-socialism"].color,
-              "408", archetypes["centralized-authoritarian"].color,
-              "462", archetypes["tourism-island"].color,
-              "682", archetypes["resource-rentier"].color,
-              "702", archetypes["financial-trade-hub"].color,
-              "276", archetypes["advanced-industrial"].color,
-              "076", archetypes["commodity-agro-export"].color,
-              "356", archetypes["emerging-industrializing"].color,
-              "756", archetypes["advanced-services"].color,
-              "#25343a"],
+            "fill-color": ["case",
+              ["boolean", ["feature-state", "political-regime-layer"], false],
+              ["match", ["get", "politicalRegime"],
+                "closed-autocracy", politicalRegimes["closed-autocracy"].color,
+                "electoral-autocracy", politicalRegimes["electoral-autocracy"].color,
+                "electoral-democracy", politicalRegimes["electoral-democracy"].color,
+                "liberal-democracy", politicalRegimes["liberal-democracy"].color,
+                "#25343a"],
+              ["match", ["to-string", ["get", "m49"]],
+                "156", archetypes["state-capitalism"].color,
+                "192", archetypes["state-socialism"].color,
+                "408", archetypes["centralized-authoritarian"].color,
+                "462", archetypes["tourism-island"].color,
+                "682", archetypes["resource-rentier"].color,
+                "702", archetypes["financial-trade-hub"].color,
+                "276", archetypes["advanced-industrial"].color,
+                "076", archetypes["commodity-agro-export"].color,
+                "356", archetypes["emerging-industrializing"].color,
+                "756", archetypes["advanced-services"].color,
+                "#25343a"]],
             "fill-opacity": ["case", ["boolean", ["feature-state", "selected"], false], 0.96, ["boolean", ["feature-state", "matches-filter"], true], 0.72, 0.2],
           },
         });
@@ -129,10 +143,13 @@ export default function WorldMap({ selectedId, activeArchetypes, onSelect }: { s
       if (item.id !== undefined) {
         const m49 = String(item.properties?.m49 ?? "");
         const category = exampleClassifications[m49];
-        instance.setFeatureState({ source: "countries", id: item.id }, { "matches-filter": activeArchetypes.length === 0 || Boolean(category && activeArchetypes.includes(category)) });
+        const regime = item.properties?.politicalRegime as PoliticalRegimeId | null;
+        const matches = (!activeArchetypes.length || Boolean(category && activeArchetypes.includes(category)))
+          && (!activeRegimes.length || Boolean(regime && activeRegimes.includes(regime)));
+        instance.setFeatureState({ source: "countries", id: item.id }, { "matches-filter": matches, "political-regime-layer": activeRegimes.length > 0 });
       }
     }
-  }, [activeArchetypes, countries]);
+  }, [activeArchetypes, activeRegimes, countries]);
 
   return <div className="map-shell"><div className="map-canvas" ref={container} aria-label="Interactive world map" />{loadError && <div className="map-data-error">The world boundary file could not be loaded.</div>}</div>;
 }

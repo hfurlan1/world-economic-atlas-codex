@@ -24,6 +24,14 @@ node scripts/prepare-geography.mjs countries.geojson map-units.geojson combined.
 npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=topojson force public/data/world-entities.topojson
 ```
 
+## Milestone 3 — Political regime layer
+
+- Added a local 2025 political-regime snapshot from Our World in Data's Regimes of the World table, sourced from V-Dem v16 (2026).
+- Preserved all four published labels and their reference year. The table contains 175 classified entities and two with no value; the rest of the 279-entity atlas remain unclassified where the source has no record.
+- Added an independent political regime filter, combined-filter matching counts, regime map coloring and source/year display in entity profiles.
+- Kept regime type separate from institutional structure; political labels are not inferred from constitutions or economic archetypes.
+- Limitation: name-based source joins use a small explicit alias list. The data module exposes unmatched source names for coverage review. Structural political fields, economic system, productive structure and full economic archetype review remain future work.
+
 ## Next milestone
 
-Add a first reviewed, source-backed classification set and expose the three specified classification dimensions as independent map layers. Keep the 279-entity geographic index as the join foundation; populate indicators only after source/year records are designed.
+Review political source name matches and coverage, then add the economic-system dimension with a documented source and decision method before integrating sector-based productive-structure indicators.

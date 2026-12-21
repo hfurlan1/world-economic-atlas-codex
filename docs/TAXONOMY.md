@@ -16,3 +16,7 @@ The ten categories and descriptions below follow the product specification. They
 | advanced-services | Advanced service economies | `#69a5ae` |
 
 The named country examples currently colored on the map are copied from the product specification. They are illustrations only, not evidence-based final assignments. Each assignment must be reviewed and recorded with a rationale, source and review date before being treated as verified. An entity may have one primary and up to two secondary archetypes; use no classification when evidence is insufficient.
+
+## Political regime categories
+
+The initial political map filter uses the four source labels from the 2025 Regimes of the World classification: closed autocracy, electoral autocracy, electoral democracy and liberal democracy. These remain separate from the product's broader political-regime and institutional-structure fields. See [DATA_SOURCES.md](DATA_SOURCES.md) for provenance, license and the exact year. A missing source value stays unclassified.

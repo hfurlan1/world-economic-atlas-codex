@@ -1,0 +1,12 @@
+{
+  "year": 2025,
+  "source": "V-Dem (2026), Regimes of the World classification, processed by Our World in Data",
+  "sourceUrl": "https://ourworldindata.org/grapher/political-regime?tab=table&time=2025",
+  "unclassified": ["Palestine", "Vatican"],
+  "categories": {
+    "closed-autocracy": ["Afghanistan", "Bahrain", "Bangladesh", "Belarus", "Burkina Faso", "China", "Cuba", "Eritrea", "Eswatini", "Guinea", "Guinea-Bissau", "Haiti", "Hong Kong", "Jordan", "Kuwait", "Laos", "Libya", "Madagascar", "Mali", "Morocco", "Myanmar", "Niger", "North Korea", "Oman", "Qatar", "Saudi Arabia", "Somalia", "South Sudan", "Sudan", "Syria", "Turkmenistan", "United Arab Emirates", "Vietnam", "Yemen"],
+    "electoral-autocracy": ["Albania", "Algeria", "Angola", "Azerbaijan", "Benin", "Bosnia and Herzegovina", "Burundi", "Cambodia", "Cameroon", "Central African Republic", "Chad", "Comoros", "Congo", "Cote d'Ivoire", "Democratic Republic of Congo", "Djibouti", "Egypt", "El Salvador", "Equatorial Guinea", "Ethiopia", "Gabon", "Georgia", "Hungary", "India", "Indonesia", "Iran", "Iraq", "Kazakhstan", "Kyrgyzstan", "Lebanon", "Mauritania", "Mexico", "Mozambique", "Nicaragua", "Pakistan", "Papua New Guinea", "Philippines", "Russia", "Rwanda", "Serbia", "Sierra Leone", "Singapore", "Tajikistan", "Tanzania", "Thailand", "Togo", "Tunisia", "Turkey", "Uganda", "Ukraine", "Uzbekistan", "Venezuela", "Zambia", "Zimbabwe"],
+    "electoral-democracy": ["Argentina", "Armenia", "Bhutan", "Bolivia", "Botswana", "Brazil", "Bulgaria", "Canada", "Cape Verde", "Colombia", "Croatia", "Dominican Republic", "East Timor", "Ecuador", "Fiji", "Gambia", "Ghana", "Greece", "Guatemala", "Guyana", "Honduras", "Israel", "Jamaica", "Kenya", "Kosovo", "Lesotho", "Liberia", "Malawi", "Malaysia", "Maldives", "Malta", "Mauritius", "Moldova", "Mongolia", "Montenegro", "Namibia", "Nepal", "Nigeria", "North Macedonia", "Panama", "Paraguay", "Peru", "Poland", "Portugal", "Romania", "Sao Tome and Principe", "Senegal", "Slovakia", "Slovenia", "Solomon Islands", "South Africa", "Sri Lanka", "Suriname", "United Kingdom", "United States", "Vanuatu"],
+    "liberal-democracy": ["Australia", "Austria", "Barbados", "Belgium", "Chile", "Costa Rica", "Cyprus", "Czechia", "Denmark", "Estonia", "Finland", "France", "Germany", "Iceland", "Ireland", "Italy", "Japan", "Latvia", "Lithuania", "Luxembourg", "Netherlands", "New Zealand", "Norway", "Seychelles", "South Korea", "Spain", "Sweden", "Switzerland", "Taiwan", "Trinidad and Tobago", "Uruguay"]
+  }
+}
