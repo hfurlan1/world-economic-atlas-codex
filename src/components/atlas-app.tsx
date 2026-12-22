@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { ArrowDownRight, ArrowUpRight, CircleHelp, Compass, Globe2, Layers3, RotateCcw, Search, X } from "lucide-react";
 import { archetypes } from "@/data/taxonomy";
@@ -32,6 +32,15 @@ export default function AtlasApp() {
   const [activeStructure, setActiveStructure] = useState<ProductiveStructureId | null>(null);
   const [activeLayer, setActiveLayer] = useState<MapLayer>("archetypes");
   const [search, setSearch] = useState("");
+  const [profileExpanded, setProfileExpanded] = useState(false);
+  useEffect(() => {
+    if (!profileExpanded) return;
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") setProfileExpanded(false);
+    }
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [profileExpanded]);
   const matchingCount = countryIndex.filter((entity) => {
     const classification = economicClassificationByEntityId.get(entity.neId);
     const regime = politicalRegimeByEntityId.get(entity.neId);
@@ -141,7 +150,7 @@ export default function AtlasApp() {
           <div className="map-caption"><span className="caption-index">01</span><span><b>One world, many economies.</b><small>Patterns emerge when we look across borders.</small></span></div>
           <div className="map-tools"><button onClick={() => setSelected(null)} title="Return to global view"><Globe2 size={15} /></button></div>
           <div className="map-attribution">BOUNDARIES: NATURAL EARTH · 1:10M · SIMPLIFIED</div>
-          {selected && selectedEntity && <CountryPanel entity={selectedEntity} onClose={() => setSelected(null)} />}
+          {selected && selectedEntity && <CountryPanel entity={selectedEntity} expanded={profileExpanded} onExpandedChange={setProfileExpanded} onClose={() => { setSelected(null); setProfileExpanded(false); }} />}
           <div className="map-footer"><span><i /> {matchingCount} {active.length || activeRegimes.length || activeSystems.length || activeStructure ? "MATCHING ENTITIES" : "BOUNDARIES"}</span><span>{activeLayer.toUpperCase()} {classificationCoverage} <b>·</b> {activeLayer === "regimes" ? "V-DEM" : "PROVISIONAL"}</span><span>REFERENCE: {activeLayer === "regimes" ? `V-DEM · ${politicalRegimeYear}` : "—"}</span></div>
         </section>
       </section>
@@ -150,7 +159,15 @@ export default function AtlasApp() {
   );
 }
 
-function CountryPanel({ entity, onClose }: { entity: GeographicEntity; onClose: () => void }) {
+function CountryPanel({ entity, expanded, onExpandedChange, onClose }: { entity: GeographicEntity; expanded: boolean; onExpandedChange: (value: boolean) => void; onClose: () => void }) {
+  const panelRef = useRef<HTMLElement>(null);
+  const expandButtonRef = useRef<HTMLButtonElement>(null);
+  const wasExpanded = useRef(false);
+  useEffect(() => {
+    if (expanded) panelRef.current?.focus();
+    else if (wasExpanded.current) expandButtonRef.current?.focus();
+    wasExpanded.current = expanded;
+  }, [expanded]);
   const classification = economicClassificationByEntityId.get(entity.neId);
   const archetype = classification ? archetypes[classification.primaryArchetype] : null;
   const regimeId = politicalRegimeByEntityId.get(entity.neId);
@@ -168,8 +185,8 @@ function CountryPanel({ entity, onClose }: { entity: GeographicEntity; onClose: 
     "special-administrative-region": "Special administrative region",
     other: "Other geographic entity",
   };
-  return (
-    <aside className="country-panel" aria-label={`${entity.name} profile`}>
+  const panel = (
+    <aside ref={panelRef} tabIndex={expanded ? -1 : undefined} className={`country-panel ${expanded ? "is-expanded" : ""}`} aria-label={`${entity.name} profile`} role={expanded ? "dialog" : undefined} aria-modal={expanded ? "true" : undefined}>
       <div className="panel-top"><span>GEOGRAPHIC PROFILE <b>·</b> {entity.iso3 ?? `NE ${entity.neId}`}</span><button onClick={onClose} aria-label="Close profile"><X size={16} /></button></div>
       <div className="profile-title"><span className="profile-kicker">GEOGRAPHIC PROFILE</span><h2>{entity.name}</h2><p>{kindLabel[entity.kind]}{parent ? <> <span>·</span> Natural Earth lists under {parent.name}</> : null}</p></div>
       <div className="profile-classification regime-profile"><span className="section-label">POLITICAL REGIME · {politicalRegimeYear}</span>{regime ? <div className="profile-archetype"><i style={{ background: regime.color }} />{regime.name}</div> : <div className="unclassified"><span /> No {politicalRegimeYear} regime value in source</div>}<small className="classification-source"><a href={politicalRegimeSourceUrl} target="_blank" rel="noreferrer">{politicalRegimeSource} ↗</a></small></div>
@@ -184,7 +201,8 @@ function CountryPanel({ entity, onClose }: { entity: GeographicEntity; onClose: 
         return <div className="indicator" key={id}><span>{indicatorLabels[id]}</span><b>{item ? formatIndicatorValue(id, item) : "Data unavailable"}</b><small>{item?.year ? `Reference year ${item.year}` : "No sourced observation"}</small>{item?.sourceUrl && item.source ? <a href={item.sourceUrl} target="_blank" rel="noreferrer" title={`${item.source}${sourceCountryName ? ` · Source table name: ${sourceCountryName}` : ""}`}>{item.source} ↗</a> : <a className="indicator-source-unavailable">No source record</a>}</div>;
       })}</div>
       <div className="panel-note"><span>i</span><p>Each figure shows its source and reference year. Nominal GDP and per-person GDP use current US dollars, so exchange rates affect comparisons.</p></div>
-      <div className="panel-actions"><button disabled>EXPAND PROFILE <ArrowUpRight size={13} /></button><button disabled>COMPARE <ArrowDownRight size={13} /></button></div>
+      <div className="panel-actions"><button ref={expandButtonRef} onClick={() => onExpandedChange(!expanded)}>{expanded ? "COLLAPSE PROFILE" : "EXPAND PROFILE"} {expanded ? <ArrowDownRight size={13} /> : <ArrowUpRight size={13} />}</button><button disabled>COMPARE <ArrowDownRight size={13} /></button></div>
     </aside>
   );
+  return expanded ? <div className="profile-modal" onClick={onClose}><div onClick={(event) => event.stopPropagation()}>{panel}</div></div> : panel;
 }

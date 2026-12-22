@@ -25,6 +25,7 @@ type AtlasCollection = FeatureCollection & { features: AtlasFeature[] };
 export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, activeSystems, activeStructure, activeLayer, onSelect }: { selectedId: string | null; activeArchetypes: ArchetypeId[]; activeRegimes: PoliticalRegimeId[]; activeSystems: EconomicSystemId[]; activeStructure: ProductiveStructureId | null; activeLayer: "archetypes" | "regimes" | "systems" | "structures"; onSelect: (id: string, name: string) => void }) {
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<MapLibreMap | null>(null);
+  const hoverPopup = useRef<maplibregl.Popup | null>(null);
   const onSelectRef = useRef(onSelect);
   const [countries, setCountries] = useState<AtlasFeature[]>([]);
   const [loadError, setLoadError] = useState(false);
@@ -126,23 +127,37 @@ export default function WorldMap({ selectedId, activeArchetypes, activeRegimes, 
         instance.fitBounds([[-180, -82], [180, 84]], { padding: { top: 74, right: 48, bottom: 64, left: 48 }, duration: 0 });
         instance.on("click", "country-fill", (event) => {
           const item = event.features?.[0];
-          if (item?.id !== undefined) onSelectRef.current(String(item.id), String(item.properties?.name ?? "Unknown entity"));
+          if (item?.id !== undefined) {
+            hoverPopup.current?.remove();
+            hoverPopup.current = null;
+            onSelectRef.current(String(item.id), String(item.properties?.name ?? "Unknown entity"));
+          }
         });
         instance.on("mousemove", "country-fill", (event) => {
           instance.getCanvas().style.cursor = "pointer";
-          const id = event.features?.[0]?.id;
-          if (id !== undefined) instance.setFilter("country-hover", ["==", ["id"], id]);
+          const hovered = event.features?.[0];
+          if (hovered?.id !== undefined) {
+            instance.setFilter("country-hover", ["==", ["id"], hovered.id]);
+            const name = String(hovered.properties?.name ?? "Unknown entity");
+            if (hoverPopup.current?.getElement().textContent === name) hoverPopup.current.setLngLat(event.lngLat);
+            else {
+              hoverPopup.current?.remove();
+              hoverPopup.current = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 10, className: "map-country-tooltip" }).setLngLat(event.lngLat).setText(name).addTo(instance);
+            }
+          }
         });
         instance.on("mouseleave", "country-fill", () => {
           instance.getCanvas().style.cursor = "";
           instance.setFilter("country-hover", ["==", ["id"], ""]);
+          hoverPopup.current?.remove();
+          hoverPopup.current = null;
         });
         setCountries(identifiedFeatures);
       } catch {
         setLoadError(true);
       }
     });
-    return () => { instance.remove(); map.current = null; };
+    return () => { hoverPopup.current?.remove(); hoverPopup.current = null; instance.remove(); map.current = null; };
   }, []);
 
   useEffect(() => {

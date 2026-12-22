@@ -115,3 +115,9 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Production build and lint passed. Data validation confirmed all 279 entity IDs are unique, every available observation has year/source/link metadata, and the Brazilian Island, Gaza Strip and West Bank did not inherit another entity's population.
 - Visual browser review is pending: the browser origin approval review timed out twice before permitting access to the local app.
 - Next: add time-series exploration and expand the World Bank observation window when official source access permits a fresh extraction.
+
+## Milestone 15 — Finish country map and profile interactions
+
+- Added a country-name tooltip on map hover and enabled the expanded country profile as an accessible dialog with Escape-to-close and focus return.
+- Kept the underlying map as the starting context; users can expand and collapse the profile without losing the selected entity.
+- Production build, TypeScript and lint passed. Manual browser verification remains pending because the local-origin approval review timed out; the interactions have not been claimed as visually verified.
