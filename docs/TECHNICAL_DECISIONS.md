@@ -48,7 +48,7 @@
 
 **Why:** National series do not always update in the same year, and the atlas should disclose each observation's year instead of implying a shared vintage. This first nine-country cohort demonstrates the data flow before geographic coverage expands.
 
-**Tradeoff:** Latest-per-series values improve freshness but can differ in reference year across indicators. The UI shows a year on each value, and source absence remains visible rather than being filled from a parent entity.
+**Tradeoff:** Latest non-null observations within the 2020–2025 query window improve freshness but can differ in reference year across indicators. The UI shows a year on each value. Territories without an independent source record remain unavailable instead of inheriting data from a parent entity. Coverage is 215 population, 209 nominal GDP, 209 GDP per capita, 208 GDP growth and 193 HDI values across 279 mapped entities.
 
 ## Initial map interaction
 

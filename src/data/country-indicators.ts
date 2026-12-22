@@ -6,12 +6,14 @@ export type CountryIndicatorValues = Record<IndicatorId, Indicator>;
 
 interface CountryIndicatorRecord {
   entityId: number;
+  sourceNames: { worldBank: string | null; undp: string | null };
   indicators: CountryIndicatorValues;
 }
 
 export const indicatorSnapshotMetadata = records.metadata;
 export const countryIndicatorRecords = records.countries as CountryIndicatorRecord[];
 export const indicatorsByEntityId = new Map(countryIndicatorRecords.map((record) => [record.entityId, record.indicators]));
+export const indicatorSourceNamesByEntityId = new Map(countryIndicatorRecords.map((record) => [record.entityId, record.sourceNames]));
 
 export const indicatorLabels: Record<IndicatorId, string> = {
   population: "Population",

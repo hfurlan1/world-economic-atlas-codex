@@ -31,6 +31,6 @@ The index includes `kind`, source-reported names/type, ISO/M49 identifiers and `
 
 ## Missing values
 
-`src/data/country-indicators.json` stores an initial observation set by Natural Earth `entityId`, separate from classification records. Each of its five indicator observations includes value, unit, reference year, source, source URL and status. The initial snapshot covers nine countries; no parent or sovereign values are copied to map units that lack their own supported observation.
+`src/data/country-indicators.json` stores observations by Natural Earth `entityId`, separate from classification records. Each record has five indicator slots with value, unit, reference year, source, source URL and status; it also retains the country name as written by each source. The current file includes all 279 map entities, but some or all values may be unavailable. World Bank observations match by ISO3, with repeated Natural Earth codes resolved against the World Bank country name. UNDP records match exact names or a documented alias. Values are not copied to map units that lack a direct source match.
 
 Use `null` with `status: "unavailable"` when there is no supported value. Never fill a gap with a guess or silently use a different year. Natural Earth includes contested and indeterminate entities; its default de facto view must be disclosed wherever those relationships matter.

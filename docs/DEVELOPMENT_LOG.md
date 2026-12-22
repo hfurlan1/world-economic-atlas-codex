@@ -105,3 +105,13 @@ npx --yes mapshaper@0.6.113 combined.geojson -simplify 8% keep-shapes -o format=
 - Unprofiled entities and unsupported values stay explicitly unavailable; no parent-country values are copied to territories.
 - Production build and lint passed; browser review confirmed country values and source links.
 - Limitation: this is an initial nine-country cohort, not full 279-entity indicator coverage.
+
+## Milestone 14 — Expand indicator coverage across the map
+
+- Expanded the indicator file to one record per each of the 279 map entities and retained the World Bank source country names alongside ISO3 joins.
+- Coverage now includes 215 population, 209 nominal GDP, 209 GDP per capita, 208 GDP growth and 193 HDI observations (1,034 sourced values across 216 entities).
+- Used exact HDI country-name matches plus documented aliases; discarded regional aggregates. Repeated Natural Earth codes are checked against source names. No country value is copied to its territories.
+- The World Bank capture was retrieved 2026-12-21 and reports a source update date of 2026-12-16. Latest non-null observations from 2020–2025 are retained with their individual years. UNDP HDI values use reference year 2025.
+- Production build and lint passed. Data validation confirmed all 279 entity IDs are unique, every available observation has year/source/link metadata, and the Brazilian Island, Gaza Strip and West Bank did not inherit another entity's population.
+- Visual browser review is pending: the browser origin approval review timed out twice before permitting access to the local app.
+- Next: add time-series exploration and expand the World Bank observation window when official source access permits a fresh extraction.
